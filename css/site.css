@@ -157,3 +157,10 @@ aside{scrollbar-width:thin;scrollbar-gutter:stable;overscroll-behavior:contain}
 .offline-save{margin:24px 0 0;padding-top:22px;border-top:1px solid var(--line)}
 .offline-save[hidden]{display:none}
 .offline-save .show-matches{margin:11px 0 8px}
+/* Map overlays and the Mature size and Pollination sections. */
+.map-overlays{margin:12px 0 0}
+#growthRecord,#pollinationRecord{margin:24px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+#growthRecord h3,#pollinationRecord h3{font-size:10px;font-weight:500;letter-spacing:1.4px;line-height:1.5;margin:0 0 12px}
+#pollinationRecord p{margin:0 0 8px;font-size:13px;line-height:1.6}
+#overlayLegend{margin-left:12px}
+.season-record>div[hidden]{display:none}

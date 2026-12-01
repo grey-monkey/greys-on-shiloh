@@ -162,7 +162,9 @@ const f=feature();if(f&&visible(f)&&f.shape==='polygon'&&!edit)paintMulti(cleanG
 const tank=DATA.features.find(f=>f.id==='gas_tank');if(tank&&visible(tank)){ctx.beginPath();ctx.arc(...screen(tank.points[0]),tankRadius(tank)*scale,0,Math.PI*2);if(!aerial){ctx.fillStyle=utilityPaint.fill;ctx.fill()}ctx.strokeStyle=tank.id===selected?(aerial?'#e6c580':'#50735b'):(aerial?'#f4eee5a0':utilityPaint.stroke);ctx.lineWidth=tank.id===selected?1.8:.9;ctx.stroke()}
 const stump=DATA.features.find(f=>f.id==='old_stump');if(stump&&visible(stump)){const q=screen(stump.points[0]);ctx.beginPath();ctx.moveTo(q[0]-4,q[1]-4);ctx.lineTo(q[0]+4,q[1]+4);ctx.moveTo(q[0]-4,q[1]+4);ctx.lineTo(q[0]+4,q[1]-4);ctx.strokeStyle=aerial?'#f2dcc0':'#968060';ctx.lineWidth=1.6;ctx.stroke();if(stump.id===selected){ctx.beginPath();ctx.arc(...q,10,0,Math.PI*2);ctx.stroke()}}
 const pole=DATA.features.find(f=>f.id==='power_pole');if(pole&&visible(pole)){const q=screen(pole.points[0]),r=poleDisplayRadius(pole),dr=r*.55;ctx.strokeStyle=pole.id===selected?(aerial?'#e6c580':'#50735b'):(aerial?'#f2dcc0':utilityPaint.stroke);ctx.lineWidth=pole.id===selected?1.8:(aerial?1.2:utilityPaint.width);ctx.beginPath();ctx.arc(...q,r,0,Math.PI*2);if(!aerial){ctx.fillStyle=utilityPaint.fill;ctx.fill()}ctx.stroke();ctx.beginPath();ctx.moveTo(q[0],q[1]-dr);ctx.lineTo(q[0]+dr,q[1]);ctx.lineTo(q[0],q[1]+dr);ctx.lineTo(q[0]-dr,q[1]);ctx.closePath();ctx.stroke()}
+drawMatureSize();
 for(const f of DATA.features.filter(f=>visible(f)&&hasPlantDot(f))){for(const p of markerPoints(f)){const q=screen(p);if(q[0]<-15||q[0]>W+15||q[1]<-15||q[1]>H+15)continue;const sel=isSelectedMarker(f,p),r=markerRadius(f);if(sel){ctx.beginPath();ctx.arc(...q,r+5,0,Math.PI*2);ctx.strokeStyle=aerial?'#faf9f5':'#243c32';ctx.lineWidth=1.5;ctx.stroke()}ctx.beginPath();ctx.arc(...q,r,0,Math.PI*2);ctx.fillStyle=markerColor(f);ctx.fill();ctx.strokeStyle=aerial?'#faf9f5':markerStyle(f).strokeColor||(markerStyle(f).family==='herbaceous'?'#657957':'#f8faf4');ctx.lineWidth=aerial?1.5:1;ctx.stroke();if(seasonActivity!=='all'&&browseMatches(f)){ctx.beginPath();ctx.arc(...q,r+3,0,Math.PI*2);ctx.strokeStyle=seasonActivity==='flowering'?'#8a4f7d':'#9b631c';ctx.lineWidth=1.5;ctx.stroke()}}}
+drawPollination();
 labelBoxes=[];handles=[];if(edit){const pts=editPoints();if(pts.length>1&&feature()?.shape!=='multipoint'){path(pts);ctx.strokeStyle=aerial?'#f2c36b':'#476f58';ctx.lineWidth=1.6;ctx.stroke()}pts.forEach((p,i)=>{const q=screen(p);handles.push(q);ctx.fillStyle=aerial?'#f2c36b':'#476f58';ctx.beginPath();ctx.arc(...q,5,0,Math.PI*2);ctx.fill();if(pts.length<6||scale>7)label(edit.id==='perimeter'?DATA.cornerNames[i]:String(i+1),[p[0],p[1]+13/scale],true)})}
 if(measurement.length){ctx.strokeStyle=aerial?'#fff':'#365345';ctx.lineWidth=1.6;ctx.beginPath();measurement.forEach((p,i)=>i?ctx.lineTo(...screen(p)):ctx.moveTo(...screen(p)));ctx.stroke();measurement.forEach(p=>{ctx.fillStyle='#bc9656';ctx.beginPath();ctx.arc(...screen(p),3.5,0,Math.PI*2);ctx.fill()});if(measurement.length===2)label(distance(...measurement).toFixed(1)+' ft',[(measurement[0][0]+measurement[1][0])/2,(measurement[0][1]+measurement[1][1])/2+12/scale],true)}
 const unit=[1,2,5,10,25,50,100].find(n=>n*scale>=40)||100;$('scaleLabel').textContent=unit+' ft';$('scaleLine').style.width=(unit*scale)+'px';
@@ -176,7 +178,57 @@ function renderPlantPhoto(profile){
  img.alt=photo.alt;img.style.objectPosition=asset.position||'50% 50%';img.style.objectFit=asset.fit||'cover';img.style.transform='scale('+(asset.zoom||1)+')';img.style.transformOrigin=asset.position||'50% 50%';
  $('plantPhotoSubject').textContent='Reference photograph: '+(photo.referenceSubject||photo.alt)+'.';$('plantPhotoAuthor').textContent=asset.author;$('plantPhotoAuthor').href=asset.sourceUrl;$('plantPhotoLicense').hidden=!asset.license;$('photoLicenseSeparator').hidden=!asset.license;$('plantPhotoLicense').textContent=asset.license;$('plantPhotoLicense').href=asset.licenseUrl;
 }
-function updateDetails(){rebuildGeometry();const f=feature(),profile=profileFor(f);$('editFeature').disabled=!f||selectionMembers().length>1;$('detailPanel').hidden=!f;$('workspace').classList.toggle('hasSelection',!!f);$('featureName').textContent=f?plantPresentation(f).title:'';$('scientificName').textContent=profile?.scientificName||'';$('scientificName').hidden=!profile?.scientificName;$('scientificNote').textContent=profile?.scientificNote||'';$('scientificNote').hidden=!profile?.scientificNote;$('cultivarRow').hidden=f?.group!=='plants'||!profile?.cultivar;$('cultivarValue').textContent=f?plantPresentation(f).cultivar:'';$('aboutSection').hidden=!profile?.about;$('aboutHeading').textContent='About';$('aboutText').textContent=profile?.about||'';renderPlantPhoto(profile);$('sourceLinks').replaceChildren();for(const source of new Map([...(profile?.aboutSources||[]),...(profile?.seasonal?.sources||[])].map(s=>[s.url,s])).values()){const a=document.createElement('a');a.textContent=source.title;a.href=source.url;a.target='_blank';a.rel='noopener';$('sourceLinks').appendChild(a)}$('seasonalRecord').hidden=!profile?.seasonal;$('floweringWindow').textContent=profile?.seasonal?.floweringLabel||'';$('harvestWindow').textContent=profile?.seasonal?.harvestLabel||'';$('seasonalNote').textContent=profile?.seasonal?.note||'';$('featureCategory').textContent=f?(profile.kind||groups[f.group]):'';$('detail').textContent=f?f.note:'';$('detail').hidden=!f?.note;$('positionBadge').hidden=!f?.positionStatus;$('positionBadge').textContent=f?.positionStatus==='estimated'?'Approximate position':f?.positionStatus==='confirmed'?'Confirmed position':'';$('identityBadge').hidden=f?.identityStatus!=='unconfirmed';$('plantRecord').hidden=f?.group!=='plants';$('transplantedValue').textContent=f?.transplantedLabel||'Not recorded';$('supplierValue').textContent=f?.supplier||'Not recorded';$('supplierUnconfirmed').hidden=f?.supplierStatus!=='unconfirmed';$('groupInfo').hidden=f?.shape!=='multipoint';$('groupInfo').textContent=f?.shape==='multipoint'?f.points.length+' marked positions':'';const basic=!!f&&['structures','paving','utilities','garden'].includes(f.group);
+// Mature size and pollination come from plantProfiles[...].matureSize and .pollination.
+const rangeText=r=>!r||r[0]==null?'':(r[1]==null||r[0]===r[1]?r[0]:r[0]+'–'+r[1])+' ft';
+// Circles use the top of the spread range; trellised vines use the minimum recommended spacing.
+const matureRadius=f=>{const m=profileFor(f)?.matureSize,s=m?.spreadFt;return s?(m.basis==='recommended spacing'?s[0]:(s[1]??s[0]))/2:0;};
+function drawMatureSize(){
+ if(!$('showMature').checked)return;
+ for(const f of DATA.features.filter(f=>visible(f)&&hasPlantDot(f))){
+  const m=profileFor(f).matureSize,rf=matureRadius(f);if(!rf)continue;
+  const r=rf*scale,col=(markerStyle(f).color||markerPalette[markerStyle(f).family]||'#6f9970').slice(0,7);
+  for(const p of markerPoints(f)){const q=screen(p);if(q[0]<-r||q[0]>W+r||q[1]<-r||q[1]>H+r)continue;
+   ctx.beginPath();ctx.arc(...q,r,0,Math.PI*2);ctx.fillStyle=col+(mode==='aerial'?'30':'1c');ctx.fill();
+   ctx.setLineDash(m.basis==='recommended spacing'?[4,3]:[]);ctx.strokeStyle=col+'aa';ctx.lineWidth=1;ctx.stroke();ctx.setLineDash([]);}
+ }
+}
+const NEEDS_PARTNER=['needs partner','partly self-fertile'];
+function pollinationCheck(f){
+ const pol=profileFor(f)?.pollination;if(!pol||!NEEDS_PARTNER.includes(pol.requirement))return null;
+ const keys=pol.partnerKeys||[];let best=null;
+ for(const g of DATA.features)if(g!==f&&g.group==='plants'&&keys.includes(plantKey(g)))for(const p of f.points)for(const q of g.points){const d=distance(p,q);if(!best||d<best.d)best={d,f:g};}
+ return {pol,best,ok:!!best&&(pol.maxDistanceFt==null||best.d<=pol.maxDistanceFt)};
+}
+function drawPollination(){
+ if(!$('showPollination').checked)return;
+ for(const f of DATA.features.filter(f=>visible(f)&&hasPlantDot(f))){const c=pollinationCheck(f);if(!c)continue;
+  for(const p of markerPoints(f)){const q=screen(p);ctx.beginPath();ctx.arc(...q,markerRadius(f)+4,0,Math.PI*2);ctx.strokeStyle=c.ok?'#3f7a4a':'#c0392b';ctx.lineWidth=2;ctx.setLineDash(c.ok?[]:[3,2]);ctx.stroke();ctx.setLineDash([]);}}
+}
+function renderGrowth(f,profile){
+ const m=f?.group==='plants'?profile?.matureSize:null;$('growthRecord').hidden=!m;if(!m)return;
+ $('matureHeight').textContent=rangeText(m.heightFt);$('matureHeight').parentElement.hidden=!m.heightFt;
+ $('matureSpread').textContent=(rangeText(m.spreadFt)||'Not recorded')+(m.basis==='recommended spacing'&&m.spreadFt?' apart on a trellis':'');
+}
+function renderPollination(f,profile){
+ const pol=f?.group==='plants'?profile?.pollination:null,show=!!pol&&pol.requirement!=='not applicable';$('pollinationRecord').hidden=!show;if(!show)return;
+ $('pollinationSummary').textContent={'none':'Sets fruit without pollination.','self-fertile':'Self-fertile: one plant sets fruit on its own.','partly self-fertile':'Sets fruit on its own, but crops better with a partner nearby.','needs partner':'Needs a pollination partner nearby to set fruit.','unknown':'Pollination needs not confirmed.'}[pol.requirement]||'';
+ let partner='';
+ if(NEEDS_PARTNER.includes(pol.requirement)){
+  const checks=selectionMembers().filter(m=>m.group==='plants').map(pollinationCheck).filter(Boolean),found=checks.filter(c=>c.best);
+  if(!found.length)partner='No partner planted yet.';
+  else if(checks.length===1){const c=checks[0],p=plantPresentation(c.best.f);partner='Nearest partner: '+[p.title,p.cultivar].filter(Boolean).join(' ')+', '+Math.round(c.best.d)+' ft away'+(pol.maxDistanceFt!=null?(c.ok?', within the '+pol.maxDistanceFt+' ft guideline.':', beyond the '+pol.maxDistanceFt+' ft guideline.'):'.');}
+  else if(pol.maxDistanceFt!=null)partner=checks.filter(c=>c.ok).length+' of '+checks.length+' plantings have a partner within '+pol.maxDistanceFt+' ft.';
+  else{const ds=found.map(c=>Math.round(c.best.d));partner='Nearest partners are '+Math.min(...ds)+'–'+Math.max(...ds)+' ft away.';}
+  if(pol.partnerRule)partner+=' Partners: '+pol.partnerRule.replace(/\.?$/,'.');
+ }
+ $('pollinationPartner').textContent=partner;$('pollinationPartner').hidden=!partner;
+ $('pollinationNote').textContent=pol.note||'';$('pollinationNote').hidden=!pol.note;
+}
+function updateOverlayLegend(){
+ const parts=[$('showMature').checked?'Circles: mature spread, top of range; dashed: vine spacing':'',$('showPollination').checked?'Rings: green has a partner in range, red dashed does not':''].filter(Boolean);
+ $('overlayLegend').textContent=parts.join(' · ');$('overlayLegend').hidden=!parts.length;
+}
+function updateDetails(){rebuildGeometry();const f=feature(),profile=profileFor(f);$('editFeature').disabled=!f||selectionMembers().length>1;$('detailPanel').hidden=!f;$('workspace').classList.toggle('hasSelection',!!f);$('featureName').textContent=f?plantPresentation(f).title:'';$('scientificName').textContent=profile?.scientificName||'';$('scientificName').hidden=!profile?.scientificName;$('scientificNote').textContent=profile?.scientificNote||'';$('scientificNote').hidden=!profile?.scientificNote;$('cultivarRow').hidden=f?.group!=='plants'||!profile?.cultivar;$('cultivarValue').textContent=f?plantPresentation(f).cultivar:'';$('aboutSection').hidden=!profile?.about;$('aboutHeading').textContent='About';$('aboutText').textContent=profile?.about||'';renderPlantPhoto(profile);$('sourceLinks').replaceChildren();for(const source of new Map([...(profile?.aboutSources||[]),...(profile?.seasonal?.sources||[]),...(f?.group==='plants'&&profile?.matureSize?.source?[profile.matureSize.source]:[]),...(f?.group==='plants'&&profile?.pollination?.source?[profile.pollination.source]:[])].map(s=>[s.url,s])).values()){const a=document.createElement('a');a.textContent=source.title;a.href=source.url;a.target='_blank';a.rel='noopener';$('sourceLinks').appendChild(a)}$('seasonalRecord').hidden=!profile?.seasonal;$('floweringWindow').textContent=profile?.seasonal?.floweringLabel||'';$('harvestWindow').textContent=profile?.seasonal?.harvestLabel||'';$('seasonalNote').textContent=profile?.seasonal?.note||'';renderGrowth(f,profile);renderPollination(f,profile);$('featureCategory').textContent=f?(profile.kind||groups[f.group]):'';$('detail').textContent=f?f.note:'';$('detail').hidden=!f?.note;$('positionBadge').hidden=!f?.positionStatus;$('positionBadge').textContent=f?.positionStatus==='estimated'?'Approximate position':f?.positionStatus==='confirmed'?'Confirmed position':'';$('identityBadge').hidden=f?.identityStatus!=='unconfirmed';$('plantRecord').hidden=f?.group!=='plants';$('transplantedValue').textContent=f?.transplantedLabel||'Not recorded';$('supplierValue').textContent=f?.supplier||'Not recorded';$('supplierUnconfirmed').hidden=f?.supplierStatus!=='unconfirmed';$('groupInfo').hidden=f?.shape!=='multipoint';$('groupInfo').textContent=f?.shape==='multipoint'?f.points.length+' marked positions':'';const basic=!!f&&['structures','paving','utilities','garden'].includes(f.group);
 $('detailPanel').classList.toggle('basic-details',basic);
 $('featureCategory').hidden=basic;
 $('detail').hidden=basic||!f?.note;
@@ -341,3 +393,6 @@ if(offlineReady){
   button.disabled=false;refreshOffline(failed?failed+' could not be saved; try again with a better signal.':'');
  };
 }
+
+// Map overlays: mature size and pollination.
+for(const id of ['showMature','showPollination'])$(id).onchange=()=>{updateOverlayLegend();draw();};

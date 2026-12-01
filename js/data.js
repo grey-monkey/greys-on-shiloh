@@ -7848,7 +7848,7 @@ const DATA = {
     "2020": "images/aerials/2020.jpg",
     "2022": "images/aerials/2022.jpg"
   },
-  "revision": 166,
+  "revision": 167,
   "registration": {
     "svg_viewbox": [0,0,3200,3200],
     "feet_per_svg_unit": 0.10031778950244188,
@@ -7934,7 +7934,28 @@ const DATA = {
         "alt": "Pecan canopy against sky and surrounding trees",
         "referenceSubject": "Pecan canopy against sky and surrounding trees"
       },
-      "markerKey": "pecan"
+      "markerKey": "pecan",
+      "matureSize": {
+        "heightFt": [70,100],
+        "spreadFt": [40,75],
+        "basis": "natural spread",
+        "source": {
+          "title": "Carya illinoinensis (Pecan) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/carya-illinoinensis/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "needs partner",
+        "partnerRule": "a pecan of the opposite flowering type (Type I with Type II); neighbors' pecans count",
+        "partnerKeys": ["pecan|"],
+        "maxDistanceFt": 200,
+        "source": {
+          "title": "Pecan Planting & Fertilization | Clemson Cooperative Extension",
+          "url": "https://hgic.clemson.edu/factsheet/pecan-planting-fertilization/"
+        },
+        "note": "The two pecans here pollinate each other only if they are opposite types, which is not recorded. Where pecans are common, pollination is rarely a problem."
+      }
     },
     "crepe myrtle|": {
       "commonName": "Crepe Myrtle",
@@ -7970,7 +7991,20 @@ const DATA = {
         "referenceSubject": "Lagerstroemia indica flowers"
       },
       "markerKey": "crepe myrtle",
-      "searchAliases": "crape myrtle"
+      "searchAliases": "crape myrtle",
+      "matureSize": {
+        "heightFt": [3,20],
+        "spreadFt": [3,20],
+        "basis": "natural spread",
+        "source": {
+          "title": "Lagerstroemia (Crepe Myrtle) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/lagerstroemia/"
+        },
+        "note": "Genus-level range covering dwarf to tree-form cultivars."
+      },
+      "pollination": {
+        "requirement": "not applicable"
+      }
     },
     "japanese cherry|": {
       "commonName": "Cherry",
@@ -8004,7 +8038,20 @@ const DATA = {
         "alt": "Japanese cherry blossoms and young foliage on the branch",
         "referenceSubject": "Japanese cherry blossoms and young foliage on the branch"
       },
-      "markerKey": "cherry"
+      "markerKey": "cherry",
+      "matureSize": {
+        "heightFt": [15,25],
+        "spreadFt": [15,25],
+        "basis": "natural spread",
+        "source": {
+          "title": "Prunus serrulata (Japanese Flowering Cherry) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/prunus-serrulata/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "not applicable"
+      }
     },
     "muscadine|hall": {
       "commonName": "Muscadine",
@@ -8052,7 +8099,24 @@ const DATA = {
         "alt": "Hall muscadine clusters ripening among green leaves",
         "referenceSubject": "Hall muscadine clusters ripening among green leaves"
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "Vines at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Hall | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/hall.html"
+        }
+      }
     },
     "muscadine|carlos": {
       "commonName": "Muscadine",
@@ -8096,7 +8160,25 @@ const DATA = {
         "alt": "Carlos muscadine on the vine.",
         "referenceSubject": "Carlos muscadine on the vine."
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "Vines at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Carlos | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/juice-cultivars/carlos.html"
+        },
+        "note": "Perfect flowers; can also pollinate female muscadines."
+      }
     },
     "sunchoke|": {
       "commonName": "Sunchoke",
@@ -8136,7 +8218,20 @@ const DATA = {
         "referenceSubject": "Sunchoke flowers"
       },
       "markerKey": "sunchoke",
-      "searchAliases": "Jerusalem artichoke sunroot"
+      "searchAliases": "Jerusalem artichoke sunroot",
+      "matureSize": {
+        "heightFt": [6,10],
+        "spreadFt": [3,5],
+        "basis": "clump spread",
+        "source": {
+          "title": "Helianthus tuberosus (Sunchoke) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/helianthus-tuberosus/"
+        },
+        "note": "Species-level, per plant; patches spread by tubers."
+      },
+      "pollination": {
+        "requirement": "not applicable"
+      }
     },
     "blackberry|prime-ark freedom": {
       "commonName": "Blackberry",
@@ -8174,7 +8269,24 @@ const DATA = {
         "alt": "Prime-Ark Freedom blackberry fruit and flowers growing on leafy canes",
         "referenceSubject": "Prime-Ark Freedom blackberry fruit and flowers growing on leafy canes"
       },
-      "markerKey": "blackberry"
+      "markerKey": "blackberry",
+      "matureSize": {
+        "heightFt": [4,10],
+        "spreadFt": [3,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Rubus Prime-Ark Freedom 'APF-153T' | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/rubus-prime-ark-freedom-apf-153t/"
+        },
+        "note": "Cultivar page; height from the description, spread from Plant Diameter."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Home Garden Erect Blackberries | Missouri State University",
+          "url": "https://ag.missouristate.edu/MtnGrv/_Files/HomeGardenErectBlackberries_Odneal.pdf"
+        }
+      }
     },
     "banana|ice cream": {
       "commonName": "Banana",
@@ -8216,6 +8328,23 @@ const DATA = {
             "url": "https://ask.ifas.ufl.edu/publication/MG040"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [10,15],
+        "spreadFt": [8,10],
+        "basis": "natural spread",
+        "source": {
+          "title": "Ice Cream (Blue Java) Banana | Trees.com",
+          "url": "https://www.trees.com/products/ice-cream-banana-tree"
+        },
+        "note": "Cultivar page. NC State species page: height 7-25 ft, width 6-10 ft."
+      },
+      "pollination": {
+        "requirement": "none",
+        "source": {
+          "title": "Banana flowers | ProMusa",
+          "url": "https://www.promusa.org/Banana+flowers"
+        }
       }
     },
     "banana|blue java": {
@@ -8258,6 +8387,23 @@ const DATA = {
             "url": "https://ask.ifas.ufl.edu/publication/MG040"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [10,15],
+        "spreadFt": [8,10],
+        "basis": "natural spread",
+        "source": {
+          "title": "Ice Cream (Blue Java) Banana | Trees.com",
+          "url": "https://www.trees.com/products/ice-cream-banana-tree"
+        },
+        "note": "Cultivar page; Blue Java and Ice Cream are the same cultivar. NC State species page: height 7-25 ft, width 6-10 ft."
+      },
+      "pollination": {
+        "requirement": "none",
+        "source": {
+          "title": "Banana flowers | ProMusa",
+          "url": "https://www.promusa.org/Banana+flowers"
+        }
       }
     },
     "rosemary|barbeque": {
@@ -8300,6 +8446,19 @@ const DATA = {
             "url": "https://www.rhs.org.uk/herbs/rosemary/grow-your-own"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [3.3,4.9],
+        "spreadFt": [1.6,3.3],
+        "basis": "clump spread",
+        "source": {
+          "title": "Salvia rosmarinus 'Barbecue' | RHS",
+          "url": "https://www.rhs.org.uk/plants/386325/salvia-rosmarinus-barbecue-pbr-ro/details"
+        },
+        "note": "Cultivar page, converted from metres. NC State species page: height 4-5 ft, width 3-4 ft."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "comfrey|": {
@@ -8335,6 +8494,19 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [1,3],
+        "spreadFt": [0.75,2.5],
+        "basis": "clump spread",
+        "source": {
+          "title": "Symphytum officinale (Comfrey) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+        },
+        "note": "Species-level for S. officinale."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "mint|mojito": {
@@ -8374,6 +8546,19 @@ const DATA = {
             "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [2.5,3],
+        "spreadFt": [1.5,1.5],
+        "basis": "clump spread",
+        "source": {
+          "title": "Mojito Mint | Platt Hill Nursery",
+          "url": "https://plants.platthillnursery.com/12120026/Plant/16868/Mojito_Mint"
+        },
+        "note": "Cultivar page. Spreads by rhizomes beyond this unless contained."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "mint|apple": {
@@ -8408,6 +8593,19 @@ const DATA = {
             "url": "https://www.rhs.org.uk/herbs/mint/grow-your-own"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [1.6,3.3],
+        "spreadFt": [3.3,4.9],
+        "basis": "clump spread",
+        "source": {
+          "title": "Mentha suaveolens (apple mint) | RHS",
+          "url": "https://www.rhs.org.uk/plants/98755/mentha-suaveolens/details"
+        },
+        "note": "Species-level, converted from metres. Spreads by rhizomes."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "sage|garden": {
@@ -8445,6 +8643,19 @@ const DATA = {
             "url": "https://www.rhs.org.uk/herbs/sage/grow-your-own"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [1,2],
+        "spreadFt": [2,3],
+        "basis": "clump spread",
+        "source": {
+          "title": "Salvia officinalis (Garden Sage) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/salvia-officinalis/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "rose|": {
@@ -8480,6 +8691,19 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/rosa/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [1,8],
+        "spreadFt": [1,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Rosa (Rose) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/rosa/"
+        },
+        "note": "Genus-level; size depends on cultivar."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "yucca|adam’s needle": {
@@ -8513,6 +8737,19 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/yucca-filamentosa/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [3,8],
+        "spreadFt": [3,5],
+        "basis": "clump spread",
+        "source": {
+          "title": "Yucca filamentosa (Adam's Needle) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/yucca-filamentosa/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "prickly pear|cape fear cactus": {
@@ -8548,6 +8785,10 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/opuntia/"
           }
         ]
+      },
+      "pollination": {
+        "requirement": "unknown",
+        "note": "The species is not identified, and prickly pear pollination varies by species."
       }
     },
     "muscadine|southern home": {
@@ -8582,7 +8823,24 @@ const DATA = {
         "alt": "Southern Home muscadines on the vine.",
         "referenceSubject": "Southern Home muscadines on the vine."
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "General muscadine spacing applied to a muscadine hybrid."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Southern Home | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/southern-home.html"
+        }
+      }
     },
     "muscadine|pineapple": {
       "commonName": "Muscadine",
@@ -8616,7 +8874,24 @@ const DATA = {
         "alt": "Pineapple Muscadine. Self fertile. 16% sugar. High yields. Mid to late season.",
         "referenceSubject": "Pineapple Muscadine. Self fertile. 16% sugar. High yields. Mid to late season."
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "General muscadine spacing: at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Pineapple | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/pineapple.html"
+        }
+      }
     },
     "muscadine|noble": {
       "commonName": "Muscadine",
@@ -8654,7 +8929,24 @@ const DATA = {
         "alt": "Noble Musadine. Self-fertile, Great for red wine. Medium size. Ripens mid-season.",
         "referenceSubject": "Noble Musadine. Self-fertile, Great for red wine. Medium size. Ripens mid-season."
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "Vines at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Noble | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/juice-cultivars/noble.html"
+        }
+      }
     },
     "feijoa|coolidge": {
       "commonName": "Feijoa",
@@ -8696,7 +8988,25 @@ const DATA = {
         "alt": "#2 - Coolidge Pineapple Guava tree in bloom with white petals, crimson stamens and glossy green leaves",
         "referenceSubject": "Coolidge Pineapple Guava tree in bloom with white petals, crimson stamens and glossy green leaves"
       },
-      "markerKey": "feijoa"
+      "markerKey": "feijoa",
+      "matureSize": {
+        "heightFt": [5,6],
+        "spreadFt": [5,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Acca sellowiana (Feijoa, Pineapple Guava) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/"
+        },
+        "note": "NC State: 5-6 ft tall with an equal spread in North Carolina, 10-15 ft in tropical areas. A Coolidge nursery page gives 10-15 ft by 10-15 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Feijoa | California Rare Fruit Growers Fruit Facts",
+          "url": "https://growables.com/information/TropicalFruit/PineappleGuavaCRFG.htm"
+        },
+        "note": "Fully self-fertile; may still crop heavier with another variety nearby."
+      }
     },
     "muscadine|ruby crisp": {
       "commonName": "Muscadine",
@@ -8730,7 +9040,24 @@ const DATA = {
         "alt": "Ruby Crisp muscadine fruit — Bottoms Nursery product photograph",
         "referenceSubject": "Ruby Crisp muscadine fruit — Bottoms Nursery product photograph"
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "General muscadine spacing: at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "RubyCrisp | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/ruby-crisp.html"
+        }
+      }
     },
     "muscadine|nesbitt": {
       "commonName": "Muscadine",
@@ -8772,7 +9099,24 @@ const DATA = {
         "alt": "Nesbitt muscadine fruit — Bottoms Nursery product photograph",
         "referenceSubject": "Nesbitt muscadine fruit — Bottoms Nursery product photograph"
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "Vines at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Nesbitt | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/nesbitt.html"
+        }
+      }
     },
     "mulberry|pakistan": {
       "commonName": "Mulberry",
@@ -8810,6 +9154,24 @@ const DATA = {
             "url": "https://www.isons.com/shop/fruit-trees/instant-orchard/io-mulberry-trees/pakistan-mulberry-tree-io/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [30,45],
+        "spreadFt": [30,45],
+        "basis": "natural spread",
+        "source": {
+          "title": "Mulberry 'Pakistan' | Devil Mountain Nursery",
+          "url": "https://devilmountainnursery.com/mulberry-pakistan-fruiting-mulberry"
+        },
+        "note": "Cultivar page. One Green World gives 15-30 ft tall; UF/IFAS advises at least 15 ft between trees."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Pakistan Mulberry | Burnt Ridge Nursery",
+          "url": "https://www.burntridgenursery.com/PAKISTAN-MULBERRY-Morus-alba/productinfo/NSMUPAK/"
+        },
+        "note": "Wind-pollinated."
       }
     },
     "fig|olympian": {
@@ -8848,6 +9210,24 @@ const DATA = {
             "url": "https://raintreenursery.com/products/olympian-fig-gal-pot"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [8,12],
+        "spreadFt": [8,10],
+        "basis": "natural spread",
+        "source": {
+          "title": "Olympian Fig | Stark Bro's",
+          "url": "https://www.starkbros.com/products/fruit-trees/fig-trees/olympian-fig"
+        },
+        "note": "Cultivar page; recommended spacing 8-12 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Olympian Fig | Burnt Ridge Nursery",
+          "url": "https://www.burntridgenursery.com/OLYMPIAN-FIG-Ficus-carica/productinfo/NSFIOLY/"
+        },
+        "note": "Common figs bear in North Carolina without pollination (NC State)."
       }
     },
     "blackberry|big daddy": {
@@ -8890,6 +9270,23 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/rubus/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [4,6],
+        "spreadFt": [4,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Big Daddy Blackberry | Trees.com",
+          "url": "https://www.trees.com/products/big-daddy-blackberry-bush"
+        },
+        "note": "Cultivar page. The University of Arkansas patent for 'A-2524T' gives about 3.5-4.6 ft tall by 3.0-3.3 ft wide in a tipped hedgerow."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Big Daddy Thornless Blackberry | One Green World",
+          "url": "https://onegreenworld.com/product/big-daddy-thornless-blackberry/"
+        }
       }
     },
     "feijoa|seedlings": {
@@ -8923,7 +9320,28 @@ const DATA = {
         "alt": "Feijoa fruit; species reference, not fruit from these seedlings",
         "referenceSubject": "Feijoa fruit; species reference, not fruit from these seedlings"
       },
-      "markerKey": "feijoa"
+      "markerKey": "feijoa",
+      "matureSize": {
+        "heightFt": [5,6],
+        "spreadFt": [5,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Acca sellowiana (Feijoa, Pineapple Guava) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/"
+        },
+        "note": "NC State: 5-6 ft tall with an equal spread in North Carolina, 10-15 ft in tropical areas."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "another feijoa, seedling or named variety",
+        "partnerKeys": ["feijoa|coolidge","feijoa|kaiteri","feijoa|marion","feijoa|waingaro","feijoa|seedlings"],
+        "maxDistanceFt": 49,
+        "source": {
+          "title": "Feijoa | California Rare Fruit Growers Fruit Facts",
+          "url": "https://growables.com/information/TropicalFruit/PineappleGuavaCRFG.htm"
+        },
+        "note": "Plant two or more bushes together for cross-pollination; poor bearing is usually a pollination problem. The 49 ft (15 m) guideline is Tui Garden's advice."
+      }
     },
     "muscadine|dixie red": {
       "commonName": "Muscadine",
@@ -8965,7 +9383,25 @@ const DATA = {
         "alt": "Dixie Red muscadines ripening in a cluster",
         "referenceSubject": "Dixie Red muscadines ripening in a cluster"
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "General muscadine spacing: at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Dixie Red Muscadine | Ison's Nursery & Vineyard",
+          "url": "https://www.isons.com/shop/muscadines/dixie-red-muscadine/"
+        },
+        "note": "Per Ison's Nursery; not on the UGA or NC State cultivar lists."
+      }
     },
     "persimmon|fuyu jiro": {
       "commonName": "Persimmon",
@@ -9003,6 +9439,24 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [6,12],
+        "basis": "natural spread",
+        "source": {
+          "title": "Diospyros kaki 'Jiro' | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki-jiro/"
+        },
+        "note": "Cultivar page gives plant diameter only. NC State species page: height 20-30 ft, width 15-25 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Jiro Fuyu Asian Persimmon | Burnt Ridge Nursery",
+          "url": "https://www.burntridgenursery.com/JIRO-FUYU-ASIAN-PERSIMMON-Diospyros-kaki/productinfo/NSPRJIR"
+        },
+        "note": "Per nursery listing."
       }
     },
     "persimmon|ichi ki kei jiro": {
@@ -9045,6 +9499,24 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [8,10],
+        "spreadFt": [8,10],
+        "basis": "natural spread",
+        "source": {
+          "title": "Ichi-Ki-Kei-Jiro Asian Persimmon | Stark Bro's",
+          "url": "https://www.starkbros.com/products/fruit-trees/persimmon-trees/ichi-ki-kei-jiro-asian-persimmon"
+        },
+        "note": "Cultivar page; spacing 8-10 ft."
+      },
+      "pollination": {
+        "requirement": "none",
+        "source": {
+          "title": "Fruit and Nut Review: Oriental Persimmons | Mississippi State Extension",
+          "url": "https://extension.msstate.edu/publications/fruit-and-nut-review-oriental-persimmons"
+        },
+        "note": "Seedless fruit may drop under stress."
       }
     },
     "mulberry|dwarf everbearing": {
@@ -9079,6 +9551,23 @@ const DATA = {
             "url": "https://wellspringgardens.com/products/dwarf-everbearing-mulberry-morus-nigra"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [10,15],
+        "spreadFt": [15,20],
+        "basis": "natural spread",
+        "source": {
+          "title": "Dwarf Everbearing Mulberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/fruit-trees/mulberry-trees/dwarf-everbearing-mulberry"
+        },
+        "note": "Cultivar page; recommended spacing 15-20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Dwarf Everbearing Mulberry | Dave Wilson Nursery",
+          "url": "https://davewilson.com/nurseries/products/fruit-trees/mulberry/dwarf-everbearing"
+        }
       }
     },
     "persimmon|fuyu": {
@@ -9117,6 +9606,23 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [20,30],
+        "spreadFt": [20,30],
+        "basis": "natural spread",
+        "source": {
+          "title": "Diospyros kaki 'Fuyu' | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/diospyros-kaki-fuyu/"
+        },
+        "note": "Cultivar page."
+      },
+      "pollination": {
+        "requirement": "none",
+        "source": {
+          "title": "Japanese Persimmon | University of Arkansas Cooperative Extension",
+          "url": "https://uaex.uada.edu/counties/white/news/horticulture/japanese_persimmon.aspx"
+        }
       }
     },
     "banana|dwarf cavendish": {
@@ -9159,6 +9665,23 @@ const DATA = {
             "url": "https://ask.ifas.ufl.edu/publication/MG040"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [8.2,13.1],
+        "spreadFt": [4.9,8.2],
+        "basis": "natural spread",
+        "source": {
+          "title": "Musa acuminata 'Dwarf Cavendish' | RHS",
+          "url": "https://www.rhs.org.uk/plants/56394/musa-acuminata-dwarf-cavendish-aaa-group-f/details"
+        },
+        "note": "Cultivar-specific; RHS 2.5-4 m tall, 1.5-2.5 m spread, converted to feet."
+      },
+      "pollination": {
+        "requirement": "none",
+        "source": {
+          "title": "Banana flowers | ProMusa",
+          "url": "https://www.promusa.org/Banana+flowers"
+        }
       }
     },
     "cassava|": {
@@ -9205,6 +9728,19 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/manihot-esculenta/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [6,10],
+        "spreadFt": [6,10],
+        "basis": "clump spread",
+        "source": {
+          "title": "Manihot esculenta (Cassava) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/manihot-esculenta/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "elderberry|bob gordon": {
@@ -9239,6 +9775,27 @@ const DATA = {
             "url": "https://grow.midwest-elderberry.coop/overview/byerselderberrypresentation.pdf"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [6,8],
+        "spreadFt": [6,8],
+        "basis": "natural spread",
+        "source": {
+          "title": "Bob Gordon Elderberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/berry-plants/elderberry-plants/bob-gordon-elderberry"
+        },
+        "note": "Cultivar page; recommended spacing 6-8 ft."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "a different American elderberry variety",
+        "partnerKeys": ["elderberry|pocahontas","elderberry|wyldewood"],
+        "maxDistanceFt": 60,
+        "source": {
+          "title": "Elderberry production in Ohio | Ohio State University",
+          "url": "https://cfaes.osu.edu/fact-sheet/elderberry-production-ohio"
+        },
+        "note": "Wind-pollinated. The 60 ft guideline is from Rutgers Extension; bloom overlap between these varieties is not confirmed."
       }
     },
     "elderberry|marge": {
@@ -9277,6 +9834,25 @@ const DATA = {
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4863952/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [6,8],
+        "spreadFt": [3,4],
+        "basis": "natural spread",
+        "source": {
+          "title": "Marge Elderberry | Trees.com",
+          "url": "https://www.trees.com/products/marge-elderberry"
+        },
+        "note": "Cultivar page. NC State S. nigra species page: height 10-20 ft, width 8-20 ft."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "another European elderberry (Sambucus nigra)",
+        "source": {
+          "title": "Marge European Elderberry | Fedco Trees",
+          "url": "https://fedcoseeds.com/trees/marge-european-elderberry-7482"
+        },
+        "note": "Sources differ on whether American elderberries can pollinate it: Fedco says yes, Raintree says it is unreliable."
       }
     },
     "elderberry|wyldewood": {
@@ -9315,6 +9891,27 @@ const DATA = {
             "url": "https://bottoms-nursery.myshopify.com/products/wyldewood-elderberry-1-gallon-container"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [5,8],
+        "spreadFt": [5,8],
+        "basis": "natural spread",
+        "source": {
+          "title": "Wyldewood Elderberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/berry-plants/elderberry-plants/wyldewood-elderberry"
+        },
+        "note": "Cultivar page; recommended spacing 5-8 ft."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "a different American elderberry variety",
+        "partnerKeys": ["elderberry|bob gordon","elderberry|pocahontas"],
+        "maxDistanceFt": 60,
+        "source": {
+          "title": "Elderberry production in Ohio | Ohio State University",
+          "url": "https://cfaes.osu.edu/fact-sheet/elderberry-production-ohio"
+        },
+        "note": "Wind-pollinated. The 60 ft guideline is from Rutgers Extension; bloom overlap between these varieties is not confirmed."
       }
     },
     "pear|hosui": {
@@ -9357,6 +9954,26 @@ const DATA = {
             "url": "https://www.isons.com/shop/fruit-trees/asian-pear-trees/hosui-asian-pear-tree/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [10,15],
+        "spreadFt": [8,10],
+        "basis": "natural spread",
+        "source": {
+          "title": "Pyrus 'Hosui' | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/pyrus-communis-hosui/"
+        },
+        "note": "Cultivar page: 10-15 ft tall, 8-10 ft wide."
+      },
+      "pollination": {
+        "requirement": "needs partner",
+        "partnerRule": "another Asian pear variety blooming at the same time, such as 20th Century, Chojuro or New Century",
+        "maxDistanceFt": 100,
+        "source": {
+          "title": "Asian Pears in the Home Orchard: Variety Selection | Penn State Extension",
+          "url": "https://extension.psu.edu/asian-pears-in-the-home-orchard-variety-selection"
+        },
+        "note": "Sources differ: Penn State advises two Asian pear varieties for good fruit set, and research lists most Japanese pears as self-incompatible; some nurseries call Hosui self-pollinating. The 100 ft guideline is from Stark Bro's."
       }
     },
     "elderberry|pocahontas": {
@@ -9399,6 +10016,27 @@ const DATA = {
             "url": "https://extension.missouri.edu/publications/af1017"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [7,15],
+        "spreadFt": [6,12],
+        "basis": "natural spread",
+        "source": {
+          "title": "Pocahontas Elderberry | Gurney's",
+          "url": "https://www.gurneys.com/products/pocahontas-elderberry"
+        },
+        "note": "Cultivar page."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "a different American elderberry variety",
+        "partnerKeys": ["elderberry|bob gordon","elderberry|wyldewood"],
+        "maxDistanceFt": 60,
+        "source": {
+          "title": "Elderberry production in Ohio | Ohio State University",
+          "url": "https://cfaes.osu.edu/fact-sheet/elderberry-production-ohio"
+        },
+        "note": "Wind-pollinated. The 60 ft guideline is from Rutgers Extension; bloom overlap between these varieties is not confirmed."
       }
     },
     "blackberry|ouachita": {
@@ -9441,6 +10079,23 @@ const DATA = {
             "url": "https://content.ces.ncsu.edu/blackberries-for-the-home-garden"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [4,5],
+        "spreadFt": [3,4],
+        "basis": "natural spread",
+        "source": {
+          "title": "Ouachita Thornless Blackberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/berry-plants/blackberry-plants/ouachita-thornless-blackberry"
+        },
+        "note": "Cultivar page; recommended spacing 3-4 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Home Garden Erect Blackberries | Missouri State University",
+          "url": "https://ag.missouristate.edu/MtnGrv/_Files/HomeGardenErectBlackberries_Odneal.pdf"
+        }
       }
     },
     "blackberry|apache": {
@@ -9483,6 +10138,23 @@ const DATA = {
             "url": "https://content.ces.ncsu.edu/blackberries-for-the-home-garden"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [3,6],
+        "spreadFt": [3,5],
+        "basis": "natural spread",
+        "source": {
+          "title": "Apache Thornless Blackberry | Trees.com",
+          "url": "https://www.trees.com/products/apache-blackberry-bush"
+        },
+        "note": "Cultivar page."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Home Garden Erect Blackberries | Missouri State University",
+          "url": "https://ag.missouristate.edu/MtnGrv/_Files/HomeGardenErectBlackberries_Odneal.pdf"
+        }
       }
     },
     "blackberry|doyle's": {
@@ -9525,6 +10197,14 @@ const DATA = {
             "url": "https://content.ces.ncsu.edu/blackberries-for-the-home-garden"
           }
         ]
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Home Garden Semi-Erect Blackberries | Missouri State University",
+          "url": "https://ag.missouristate.edu/MtnGrv/_Files/HomeGardenSemiErectBlackberries_Odneal.pdf"
+        },
+        "note": "Based on general blackberry guidance; no Doyle's-specific source."
       }
     },
     "blackberry|black satin": {
@@ -9567,6 +10247,24 @@ const DATA = {
             "url": "https://content.ces.ncsu.edu/blackberries-for-the-home-garden"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [4,8],
+        "spreadFt": [3,5],
+        "basis": "natural spread",
+        "source": {
+          "title": "Black Satin Thornless Blackberry | Trees.com",
+          "url": "https://www.trees.com/products/black-satin-thornless-blackberry"
+        },
+        "note": "Cultivar page."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Black Satin Thornless Blackberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/berry-plants/blackberry-plants/black-satin-thornless-blackberry"
+        },
+        "note": "Stark Bro's says it crops better with another variety nearby."
       }
     },
     "blackberry|chester": {
@@ -9609,6 +10307,23 @@ const DATA = {
             "url": "https://content.ces.ncsu.edu/blackberries-for-the-home-garden"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [4,5],
+        "spreadFt": [3,4],
+        "basis": "natural spread",
+        "source": {
+          "title": "Chester Thornless Blackberry | Stark Bro's",
+          "url": "https://www.starkbros.com/products/berry-plants/blackberry-plants/chester-thornless-blackberry"
+        },
+        "note": "Cultivar page; recommended spacing 5-6 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Home Garden Semi-Erect Blackberries | Missouri State University",
+          "url": "https://ag.missouristate.edu/MtnGrv/_Files/HomeGardenSemiErectBlackberries_Odneal.pdf"
+        }
       }
     },
     "muscadine|ison": {
@@ -9651,7 +10366,24 @@ const DATA = {
         "alt": "Ison muscadine fruit — Ison’s Nursery product photograph",
         "referenceSubject": "Ison muscadine fruit — Ison’s Nursery product photograph"
       },
-      "markerKey": "muscadine"
+      "markerKey": "muscadine",
+      "matureSize": {
+        "heightFt": null,
+        "spreadFt": [10,20],
+        "basis": "recommended spacing",
+        "source": {
+          "title": "Muscadine Grapes in the Home Garden | NC State Extension",
+          "url": "https://content.ces.ncsu.edu/muscadine-grapes-in-the-home-garden"
+        },
+        "note": "Vines at least 10 ft apart in the row, preferably 20 ft."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Ison | UGA Muscadine Grape Breeding",
+          "url": "https://muscadines.caes.uga.edu/cultivars/fresh-market-cultivars/ison.html"
+        }
+      }
     },
     "taro|": {
       "commonName": "Taro",
@@ -9693,6 +10425,19 @@ const DATA = {
             "url": "https://gofarmhawaii.org/wp-content/uploads/2024/06/Upland-Taro-Cultivation-Manual.pdf"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [3,6],
+        "spreadFt": [3,6],
+        "basis": "clump spread",
+        "source": {
+          "title": "Colocasia esculenta (Taro) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/colocasia-esculenta/"
+        },
+        "note": "Species-level."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "achira|": {
@@ -9735,6 +10480,19 @@ const DATA = {
             "url": "https://cipotato.org/genebankcip/process/andean-root-and-tuber-crops-artcs/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [1.5,8.2],
+        "spreadFt": [1.5,3],
+        "basis": "clump spread",
+        "source": {
+          "title": "Canna indica (Achira, Edible Canna) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/canna-indica/"
+        },
+        "note": "Species-level; NC State lists Canna edulis as previously known as Canna indica."
+      },
+      "pollination": {
+        "requirement": "not applicable"
       }
     },
     "serviceberry|": {
@@ -9769,6 +10527,23 @@ const DATA = {
             "url": "https://plants.ces.ncsu.edu/plants/amelanchier/"
           }
         ]
+      },
+      "matureSize": {
+        "heightFt": [15,25],
+        "spreadFt": [15,25],
+        "basis": "natural spread",
+        "source": {
+          "title": "Amelanchier (Serviceberry) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/amelanchier/"
+        },
+        "note": "Genus-level."
+      },
+      "pollination": {
+        "requirement": "self-fertile",
+        "source": {
+          "title": "Serviceberry in the Garden | Utah State University Extension",
+          "url": "https://extension.usu.edu/yardandgarden/research/serviceberry-in-the-garden"
+        }
       }
     },
     "feijoa|marion": {
@@ -9807,7 +10582,28 @@ const DATA = {
         "alt": "Marion feijoa fruit growing on a leafy branch",
         "referenceSubject": "Marion feijoa fruit growing on a leafy branch"
       },
-      "markerKey": "feijoa"
+      "markerKey": "feijoa",
+      "matureSize": {
+        "heightFt": [9,9.8],
+        "spreadFt": [6.6,7.4],
+        "basis": "natural spread",
+        "source": {
+          "title": "Feijoa 'Marion' | The Plant Company (NZ)",
+          "url": "https://www.theplantcompany.co.nz/shop/product/fruit-trees/feijoa-marion"
+        },
+        "note": "Cultivar page from New Zealand, converted from metres; NC plants may stay smaller."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "a different feijoa flowering at the same time",
+        "partnerKeys": ["feijoa|coolidge","feijoa|kaiteri","feijoa|waingaro","feijoa|seedlings"],
+        "maxDistanceFt": 49,
+        "source": {
+          "title": "Pineapple Guava Varieties | Growables",
+          "url": "https://growables.org/information/TropicalFruit/pineappleguavavarieties.htm"
+        },
+        "note": "No Marion-specific source; all feijoas except 'Unique' are described as at best partly self-fertile. The 49 ft (15 m) guideline is Tui Garden's advice."
+      }
     },
     "feijoa|waingaro": {
       "commonName": "Feijoa",
@@ -9853,7 +10649,28 @@ const DATA = {
         "alt": "Feijoa flowers outdoors, from Raintree Nursery's Waingaro listing",
         "referenceSubject": "Feijoa flowers outdoors, from Raintree Nursery's Waingaro listing"
       },
-      "markerKey": "feijoa"
+      "markerKey": "feijoa",
+      "matureSize": {
+        "heightFt": [5,6],
+        "spreadFt": [5,6],
+        "basis": "natural spread",
+        "source": {
+          "title": "Acca sellowiana (Feijoa, Pineapple Guava) | NC Extension Gardener Plant Toolbox",
+          "url": "https://plants.ces.ncsu.edu/plants/acca-sellowiana/"
+        },
+        "note": "Species-level; NC State: 5-6 ft with an equal spread in North Carolina. Nursery heights for Waingaro run 8-12 ft."
+      },
+      "pollination": {
+        "requirement": "partly self-fertile",
+        "partnerRule": "a different feijoa flowering at the same time",
+        "partnerKeys": ["feijoa|coolidge","feijoa|kaiteri","feijoa|marion","feijoa|seedlings"],
+        "maxDistanceFt": 49,
+        "source": {
+          "title": "Waingaro Pineapple Guava | One Green World",
+          "url": "https://onegreenworld.com/product/waingaro-pineapple-guava/"
+        },
+        "note": "The 49 ft (15 m) guideline is Tui Garden's advice."
+      }
     },
     "feijoa|kaiteri": {
       "commonName": "Feijoa",
@@ -9891,7 +10708,28 @@ const DATA = {
         "alt": "Kaiteri feijoa fruit growing on the branch",
         "referenceSubject": "Kaiteri feijoa fruit growing on the branch"
       },
-      "markerKey": "feijoa"
+      "markerKey": "feijoa",
+      "matureSize": {
+        "heightFt": [8.2,9],
+        "spreadFt": [6.6,7.4],
+        "basis": "natural spread",
+        "source": {
+          "title": "Feijoa 'Kaiteri' | The Plant Company (NZ)",
+          "url": "https://www.theplantcompany.co.nz/shop/product/fruit-trees/feijoa-kaiteri"
+        },
+        "note": "Cultivar page from New Zealand, converted from metres; NC plants may stay smaller."
+      },
+      "pollination": {
+        "requirement": "needs partner",
+        "partnerRule": "a different feijoa flowering at the same time",
+        "partnerKeys": ["feijoa|coolidge","feijoa|marion","feijoa|waingaro","feijoa|seedlings"],
+        "maxDistanceFt": 49,
+        "source": {
+          "title": "Feijoa variety favourites | Tui Garden",
+          "url": "https://tuigarden.co.nz/ideas-and-inspiration/feijoa-variety-favourites/"
+        },
+        "note": "Sources differ: Tui Garden says it needs a pollinator; One Green World says it is partly self-fertile. The 49 ft (15 m) guideline is Tui Garden's advice."
+      }
     }
   },
   "plantingGroupingPolicy": "Within one plant profile, known identical transplant date and supplier share one planting entry. Selecting that entry highlights every member. Unknown dates or suppliers remain separate; all coordinates and records remain individually stored.",
