@@ -322,3 +322,22 @@ for(const g of plantGroups)$('browse-'+g.id).onclick=()=>selectPlantGroup(g.id);
 refreshBrowse();
 
 $('showMatches').onclick=showMatches;
+
+// Offline: sw.js keeps the page, code and data; the Offline panel also saves every photo and aerial.
+const MEDIA_CACHE='media-v1';
+const offlineReady='serviceWorker' in navigator&&'caches' in window&&window.isSecureContext&&location.protocol.startsWith('http');
+const mediaUrls=()=>[...new Set([...Object.values(DATA.plantPhotos).map(p=>p.src),...Object.values(aerialSources)])].map(u=>new URL(u,location.href).href);
+async function refreshOffline(note=''){
+ const cache=await caches.open(MEDIA_CACHE),urls=mediaUrls();let saved=0;for(const u of urls)if(await cache.match(u))saved++;
+ $('offlineStatus').textContent=(saved===urls.length?'All '+urls.length+' photos and aerials are saved on this device.':saved?saved+' of '+urls.length+' photos and aerials are saved on this device.':'Photos and aerials load when viewed. Save them to browse without a signal.')+(note?' '+note:'');
+ $('saveOffline').hidden=saved===urls.length;
+}
+if(offlineReady){
+ navigator.serviceWorker.register('sw.js').catch(()=>{});
+ $('offlineSection').hidden=false;refreshOffline();
+ $('saveOffline').onclick=async()=>{
+  const button=$('saveOffline'),cache=await caches.open(MEDIA_CACHE),urls=mediaUrls();let done=0,failed=0;button.disabled=true;
+  for(const u of urls){if(!(await cache.match(u))){try{const res=await fetch(u);if(res.ok)await cache.put(u,res);else failed++;}catch(e){failed++;}}done++;$('offlineStatus').textContent='Saving '+done+' of '+urls.length+'…';}
+  button.disabled=false;refreshOffline(failed?failed+' could not be saved; try again with a better signal.':'');
+ };
+}

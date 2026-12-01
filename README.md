@@ -22,6 +22,7 @@ The map supports individual plant selection, grouped planting records, seasonal 
 | `images/plants/` | Plant reference photos, sized for the details panel |
 | `images/aerials/` | Aerial imagery, one file per year, loaded only in Aerial view |
 | `archive/edit-history.json` | Earlier positions, placement batches and measurement notes; the site does not load it |
+| `sw.js`, `manifest.webmanifest` | Offline support and home-screen install |
 
 ## Updating
 
@@ -29,7 +30,13 @@ The map supports individual plant selection, grouped planting records, seasonal 
 - **Search** matches a plant's common name, cultivar and scientific name. Other names to match go in the profile's `searchAliases`, such as `"crape myrtle"`.
 - **Legacy plants** (supplier `"Legacy"`, already growing before planting records began) are listed separately in planting history, each with its `locationLabel`.
 - **Photos** go in `images/plants/`, with an entry in `plantPhotos` whose `src` points to the file. About 900 px on the short side is plenty for the details panel.
-- **Build number:** after changing any file, raise the number in `index.html` in both places: the `map-build` meta tag and the `?v=` on the stylesheet and script links. Browsers then load the new files instead of cached copies. Also set `revision` in `js/data.js` to match; exported edit files are named with it.
+- **Build number:** after changing any file, raise the number in `index.html` in both places: the `map-build` meta tag and the `?v=` on the stylesheet and script links. Browsers then load the new files instead of cached copies. Also set `revision` in `js/data.js` and `VERSION` in `sw.js` to match; exported edit files are named with the revision, and phones pick up a new offline copy when `VERSION` changes.
+
+## Offline use
+
+`sw.js` is a service worker. On greysonshiloh.com it saves the page, code and data, so the map opens without a signal, and it keeps each photo and aerial once viewed. The **Offline** panel in Explore saves all photos and aerials at once (about 8 MB). On a phone, adding the site to the home screen opens it like an app (`manifest.webmanifest`, icons in `images/`).
+
+Saved photos are reused by file name, so give a replaced photo a new file name. Offline saving does not apply when `index.html` is opened from disk.
 
 ## Publishing
 
