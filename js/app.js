@@ -31,7 +31,7 @@ function renderBrowseNames(){const list=$('plantResults');list.replaceChildren()
 }}
 renderBrowseNames();
 const relatedPlant=f=>{const active=feature();return !selectedPlantGroup&&!selectedPlantingGroup&&active?.group==='plants'&&f.id!==selected&&plantKey(f)===plantKey(active)};
-function selectPlantGroup(id){const group=plantGroups.find(g=>g.id===id);if(group){const mobileNav=$('workspace').classList.contains('navOpen');select(group.id,group.key);if(mobileNav)$('featureName').focus({preventScroll:true});}}
+function selectPlantGroup(id){const group=plantGroups.find(g=>g.id===id);if(group){const mobileNav=$('workspace').classList.contains('navOpen')||listLayout?.matches;select(group.id,group.key);if(mobileNav)$('featureName').focus({preventScroll:true});}}
 
 let selectionReturnFocus=null;
 let selectionView=null,editorMode=false,seasonActivity='all';
@@ -89,6 +89,9 @@ function showMatches(){
 }
 // Same condition as the phone rules in site.css: narrow screens, and phones held sideways.
 const phoneLayout=window.matchMedia?.('(max-width:800px),(max-width:1000px) and (max-height:520px)');
+// Phones held upright show the plant list below the map (site.css); the map's height follows the property's shape.
+const listLayout=window.matchMedia?.('(max-width:800px) and (orientation:portrait)');
+{const xs=DATA.working.map(p=>p[0]),ys=DATA.working.map(p=>p[1]);document.documentElement.style.setProperty('--property-aspect',((Math.max(...ys)-Math.min(...ys))/(Math.max(...xs)-Math.min(...xs))).toFixed(4));}
 function fit(){
  stopCamera();const xs=DATA.working.map(p=>p[0]),ys=DATA.working.map(p=>p[1]);
  const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);

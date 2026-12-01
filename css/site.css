@@ -167,3 +167,16 @@ aside{scrollbar-width:thin;scrollbar-gutter:stable;overscroll-behavior:contain}
 /* Phones held sideways: a slimmer header leaves more height for the map. */
 @media(max-width:1000px) and (max-height:520px){header{height:56px}.wordmark{width:190px}.brand{flex-basis:190px}.workspace,.workspace.hasSelection{height:calc(100dvh - 56px)}aside{top:56px}.navOpen .mobile-shade{inset:56px 0 0}}
 @media(min-width:600px) and (max-width:1000px) and (max-height:520px){#detailPanel{top:56px}}
+/* Phones held upright: the map is sized to the property, with the plant list below it.
+   A plant's details open in place of the list, so the whole map stays in view. */
+@media(max-width:800px) and (orientation:portrait){
+:root{--map-h:min(calc((100vw - 24px) * var(--property-aspect,.906) + 115px),62dvh)}
+main{order:1;flex:none;height:var(--map-h)}
+aside,.navOpen aside{order:2;display:block;position:static;flex:1;min-height:0;width:auto;z-index:auto;padding:22px 18px 32px;border-right:0;border-top:1px solid var(--line)}
+#layersButton,#closeNav,.navOpen .mobile-shade{display:none}
+#detailPanel{top:calc(76px + var(--map-h));bottom:0;max-height:none;min-height:0;border-radius:0;border-width:1px 0 0;box-shadow:none}
+.hasSelection .map-bottom-controls{bottom:18px}
+.hasSelection .map-caption{display:block}
+}
+/* Phones zoom the page when a field under 16px gains focus. */
+@media(max-width:800px),(max-width:1000px) and (max-height:520px){#navigation #plantSearch,#navigation #year,#navigation #seasonMonth,#navigation #feature{font-size:16px}}
