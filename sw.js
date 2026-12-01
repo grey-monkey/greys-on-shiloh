@@ -2,7 +2,7 @@
 // Keeps the page, code and data so the map opens without a signal, and keeps
 // each photo and aerial once it has been viewed or saved from the Offline panel.
 // Raise VERSION with the build number so phones pick up the new files.
-const VERSION = '167';
+const VERSION = '168';
 const SHELL_CACHE = 'shell-' + VERSION;
 const MEDIA_CACHE = 'media-v1'; // photos and aerials; give a replaced image a new file name
 const NETWORK_WAIT_MS = 4000;    // how long to wait on a weak signal before using the saved copy

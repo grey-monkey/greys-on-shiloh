@@ -3,7 +3,7 @@
 const $=id=>document.getElementById(id), c=$('map'),ctx=c.getContext('2d');
 const BASE=JSON.parse(JSON.stringify(DATA));
 let W=0,H=0,scale=1,cx=0,cy=0,mode='plan',selected='',edit=null,measure=false,measurement=[],drag=null,changed=false,handles=[],pointers=new Map(),pinch=null;
-let cameraFrame=0,selectedPlantGroup='',selectedPlantingGroup='',selectedPointIndex=null;
+let cameraFrame=0,atFit=false,selectedPlantGroup='',selectedPlantingGroup='',selectedPointIndex=null;
 const plantKey=f=>f.profileKey||[f.commonName||f.name,f.cultivar||''].map(v=>v.trim().toLowerCase()).join('|');
 const plantingKey=f=>f.transplanted&&f.supplier?JSON.stringify([plantKey(f),f.transplanted,f.supplier.trim().toLowerCase()]):JSON.stringify(['individual',f.id]);
 const plantGroups=[...DATA.features.filter(f=>f.group==='plants').reduce((m,f)=>{const key=plantKey(f);if(!m.has(key))m.set(key,{key,id:f.id,members:[]});m.get(key).members.push(f);return m},new Map()).values()];
@@ -71,7 +71,7 @@ function status(t){$('readout').textContent=t;}
 function markChanged(){changed=true;$('saveStatus').hidden=false;$('saveStatus').textContent='Unsaved edits';}
 function stopCamera(){if(cameraFrame)cancelAnimationFrame(cameraFrame);cameraFrame=0;}
 function moveCamera(target,animate=true){
- stopCamera();const from={cx,cy,scale};
+ stopCamera();atFit=!!target.fit;const from={cx,cy,scale};
  if(!animate||window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){({cx,cy,scale}=target);draw();return;}
  const start=performance.now();
  function step(now){const t=Math.min(1,Math.max(0,(now-start)/240)),ease=1-Math.pow(1-t,3);
@@ -87,8 +87,33 @@ function showMatches(){
  const z=Math.max(.1,Math.min(6,(v.width-72)/Math.max(70,x1-x0+30),(v.height-72)/Math.max(70,y1-y0+30)));
  moveCamera({cx:(x0+x1)/2-(v.x+v.width/2-W/2)/z,cy:(y0+y1)/2+(v.y+v.height/2-H/2)/z,scale:z});
 }
-function fit(){stopCamera();const ps=DATA.working;const xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]);cx=(Math.min(...xs)+Math.max(...xs))/2;cy=(Math.min(...ys)+Math.max(...ys))/2;scale=Math.min(W/(Math.max(...xs)-Math.min(...xs)+65),(H-80)/(Math.max(...ys)-Math.min(...ys)+35));draw();}
-function resize(){const first=!W||!H;W=c.clientWidth;H=c.clientHeight;const r=devicePixelRatio||1;c.width=Math.round(W*r);c.height=Math.round(H*r);ctx.setTransform(r,0,0,r,0,0);if(first)fit();else draw();}
+// Same condition as the phone rules in site.css: narrow screens, and phones held sideways.
+const phoneLayout=window.matchMedia?.('(max-width:800px),(max-width:1000px) and (max-height:520px)');
+function fit(){
+ stopCamera();const xs=DATA.working.map(p=>p[0]),ys=DATA.working.map(p=>p[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ cx=(x0+x1)/2;cy=(y0+y1)/2;
+ if(phoneLayout?.matches){const v=phoneFitArea(x1-x0,y1-y0);scale=v.scale;cx-=(v.x-W/2)/scale;cy+=(v.y-H/2)/scale;}
+ else scale=Math.min(W/(x1-x0+65),(H-80)/(y1-y0+35));
+ atFit=true;draw();
+}
+// On a phone the property is drawn as large as the open map allows, clear of the caption and
+// north arrow at the top and the scale and zoom controls in the bottom corners: between the top
+// and bottom controls when the screen is tall, between the corner controls when it is wide.
+function phoneFitArea(w,h){
+ const space=openMapArea(),r=c.getBoundingClientRect(),k=W/r.width,gap=12,mid=space.x+space.width/2;
+ const box=el=>{const b=el.getBoundingClientRect();return {left:(b.left-r.left)*k,right:(b.right-r.left)*k,top:(b.top-r.top)*k,bottom:(b.bottom-r.top)*k};};
+ const tops=[...document.querySelectorAll('.map-caption,.north-arrow')].map(box).filter(b=>b.bottom-b.top>1&&b.top<space.y+space.height/2);
+ const corners=[...document.querySelectorAll('.map-scale,.zoom')].map(box).filter(b=>b.bottom>b.top);
+ const top=Math.max(space.y,...tops.map(b=>b.bottom))+gap,bottom=Math.min(space.y+space.height,...corners.map(b=>b.top))-gap;
+ const side=Math.max(0,...[...tops,...corners].map(b=>(b.left+b.right)/2<mid?b.right-space.x:space.x+space.width-b.left))+gap;
+ const tall={scale:Math.min((space.width-2*gap)/w,(bottom-top)/h),x:mid,y:(top+bottom)/2};
+ const wide={scale:Math.min((space.width-2*side)/w,(space.height-2*gap)/h),x:mid,y:space.y+space.height/2};
+ const v=wide.scale>tall.scale?wide:tall;v.scale=Math.max(.4,v.scale);return v;
+}
+// Keep the whole property in view when the screen changes shape, such as turning a phone,
+// unless the map has been moved since it was last fitted.
+function resize(){const first=!W||!H,w=c.clientWidth,h=c.clientHeight,changed=w!==W||h!==H;W=w;H=h;const r=devicePixelRatio||1;c.width=Math.round(W*r);c.height=Math.round(H*r);ctx.setTransform(r,0,0,r,0,0);if(first||(atFit&&changed))fit();else draw();}
 function path(pts){ctx.beginPath();pts.forEach((p,i)=>{const q=screen(p);i?ctx.lineTo(...q):ctx.moveTo(...q)});ctx.closePath();}
 function center(f){return f.points.reduce((a,p)=>[a[0]+p[0]/f.points.length,a[1]+p[1]/f.points.length],[0,0]);}
 let labelBoxes=[];
@@ -302,7 +327,7 @@ function select(id,groupKey='',plantingGroupKey='',pointIndex=null){
  const priorProfile=feature()?.group==='plants'?plantKey(feature()):selected,priorScroll=$('detailPanel').scrollTop;
  stopCamera();if(edit)finishEdit(true);
  const f=DATA.features.find(f=>f.id===id),isNew=id!==selected||groupKey!==selectedPlantGroup||plantingGroupKey!==selectedPlantingGroup||pointIndex!==selectedPointIndex;
- if(f&&!selectionView){selectionView={cx,cy,scale};selectionReturnFocus=document.activeElement;}
+ if(f&&!selectionView){selectionView={cx,cy,scale,fit:atFit};selectionReturnFocus=document.activeElement;}
  selected=f?id:'';selectedPointIndex=f?pointIndex:null;selectedPlantGroup=f?groupKey:'';selectedPlantingGroup=f?plantingGroupKey:'';$('feature').value=selected;
  if(f)$('layer-'+f.group).checked=true;
  closeNav();updateDetails();
@@ -317,13 +342,13 @@ function startEdit(id){if(!editorMode)return;selectedPointIndex=null;selectedPla
 function inside(p,poly){let v=false;for(let i=0,j=poly.length-1;i<poly.length;j=i++){const a=poly[i],b=poly[j];if((a[1]>p[1])!==(b[1]>p[1])&&p[0]<(b[0]-a[0])*(p[1]-a[1])/(b[1]-a[1])+a[0])v=!v}return v;}
 function hit(x,y){const p=world(x,y),candidates=DATA.features.filter(visible);const near=nearbyPlants(x,y);if(near.length)return near[0];const stump=candidates.find(f=>(f.group==='references'||f.id==='power_pole')&&distance(screen(f.points[0]),[x,y])<Math.max(16,f.id==='power_pole'?poleDisplayRadius(f)+4:16));if(stump)return stump;const tank=candidates.find(f=>f.id==='gas_tank'&&distance(p,f.points[0])<=tankRadius(f)+4/scale);if(tank)return tank;return candidates.filter(f=>f.shape==='polygon'&&insideMulti(p,cleanGeometry[f.id])).sort((a,b)=>multiArea(cleanGeometry[a.id])-multiArea(cleanGeometry[b.id]))[0];}
 c.onpointerdown=e=>{closePlantChoices();stopCamera();const p=eventPoint(e);pointers.set(e.pointerId,p);c.setPointerCapture(e.pointerId);if(pointers.size===2){const [a,b]=[...pointers.values()];pinch={distance:distance(a,b),scale,anchor:world((a[0]+b[0])/2,(a[1]+b[1])/2)};drag=null;return}if(pointers.size>2)return;let index=-1;if(edit){let best=22;editPoints().forEach((q,i)=>{const d=distance(screen(q),p);if(d<best){best=d;index=i}})}drag={start:p,cx,cy,index,moved:false};};
-c.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const p=eventPoint(e);pointers.set(e.pointerId,p);if(pinch&&pointers.size>=2){const [a,b]=[...pointers.values()],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2];scale=Math.min(35,Math.max(.4,pinch.scale*distance(a,b)/Math.max(1,pinch.distance)));cx=pinch.anchor[0]-(mid[0]-W/2)/scale;cy=pinch.anchor[1]+(mid[1]-H/2)/scale;draw();return}if(!drag)return;if(distance(p,drag.start)>3)drag.moved=true;if(drag.index>=0){editPoints()[drag.index]=world(...p)}else{cx=drag.cx-(p[0]-drag.start[0])/scale;cy=drag.cy+(p[1]-drag.start[1])/scale}draw();};
+c.onpointermove=e=>{if(!pointers.has(e.pointerId))return;const p=eventPoint(e);pointers.set(e.pointerId,p);if(pinch&&pointers.size>=2){atFit=false;const [a,b]=[...pointers.values()],mid=[(a[0]+b[0])/2,(a[1]+b[1])/2];scale=Math.min(35,Math.max(.4,pinch.scale*distance(a,b)/Math.max(1,pinch.distance)));cx=pinch.anchor[0]-(mid[0]-W/2)/scale;cy=pinch.anchor[1]+(mid[1]-H/2)/scale;draw();return}if(!drag)return;if(distance(p,drag.start)>3)drag.moved=true;if(drag.index>=0){editPoints()[drag.index]=world(...p)}else{atFit=false;cx=drag.cx-(p[0]-drag.start[0])/scale;cy=drag.cy+(p[1]-drag.start[1])/scale}draw();};
 c.onpointerup=e=>{const p=eventPoint(e);pointers.delete(e.pointerId);if(pinch){if(pointers.size<2)pinch=null;drag=null;return}if(drag&&!drag.moved&&drag.index<0&&!edit){if(measure){if(measurement.length===2)measurement=[];measurement.push(world(...p));status(measurement.length===1?'Select the second point':distance(...measurement).toFixed(1)+' ft · grid distance');draw()}else{const matches=nearbyPlants(...p);const nearestDistance=f=>Math.min(...markerPoints(f).map(q=>distance(screen(q),p)));const direct=matches.length&&nearestDistance(matches[0])<=markerRadius(matches[0])+3&&(matches.length===1||nearestDistance(matches[1])-nearestDistance(matches[0])>2);if(direct)selectMapPlant(matches[0],...p);else if(matches.length>1)showPlantChoices(matches,...p);else{const f=hit(...p);if(f)selectMapPlant(f,...p)}}}drag=null;};
 c.onpointercancel=e=>{pointers.delete(e.pointerId);drag=null;pinch=null};
-c.addEventListener('wheel',e=>{stopCamera();e.preventDefault();const p=eventPoint(e),anchor=world(...p);scale=Math.min(35,Math.max(.4,scale*Math.exp(-e.deltaY*.001)));cx=anchor[0]-(p[0]-W/2)/scale;cy=anchor[1]+(p[1]-H/2)/scale;draw()},{passive:false});
+c.addEventListener('wheel',e=>{stopCamera();atFit=false;e.preventDefault();const p=eventPoint(e),anchor=world(...p);scale=Math.min(35,Math.max(.4,scale*Math.exp(-e.deltaY*.001)));cx=anchor[0]-(p[0]-W/2)/scale;cy=anchor[1]+(p[1]-H/2)/scale;draw()},{passive:false});
 $('closePlantChoices').onclick=closePlantChoices;
 $('feature').onchange=e=>select(e.target.value);$('editFeature').onclick=()=>{if(feature())startEdit(feature().id)};$('edit').onclick=()=>startEdit('perimeter');$('cancelEdit').onclick=()=>finishEdit(false);
-$('plus').onclick=()=>{stopCamera();scale=Math.min(35,scale*1.3);draw()};$('minus').onclick=()=>{stopCamera();scale=Math.max(.4,scale/1.3);draw()};$('fit').onclick=fit;
+$('plus').onclick=()=>{stopCamera();atFit=false;scale=Math.min(35,scale*1.3);draw()};$('minus').onclick=()=>{stopCamera();atFit=false;scale=Math.max(.4,scale/1.3);draw()};$('fit').onclick=fit;
 for(const id of ['aerial','plan'])$(id).onclick=()=>{mode=id;for(const key of ['aerial','plan'])$(key).setAttribute('aria-pressed',key===mode);$('year').disabled=mode==='plan';draw()};$('year').onchange=draw;
 for(const id of ['working','boundary','grid',...Object.keys(groups).map(g=>'layer-'+g)])$(id).onchange=()=>{if(edit)finishEdit(true);draw()};
 $('measure').onclick=()=>{if(!editorMode)return;finishEdit(true);measure=!measure;$('measure').setAttribute('aria-pressed',measure);status(measure?'Select two points to measure':'');};$('clear').onclick=()=>{measurement=[];status(measure?'Select two points to measure':'');draw()};
