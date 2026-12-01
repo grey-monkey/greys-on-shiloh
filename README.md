@@ -6,14 +6,32 @@ An interactive planting map and field record for a one-acre food forest.
 
 [greysonshiloh.com](https://greysonshiloh.com)
 
-`index.html` is the complete standalone website (Build 141). Open it in a browser to use the map locally. Plant records, reference photographs, and map imagery are embedded; no installation or build step is required.
+Open `index.html` in a browser to use the map locally. No installation or build step is required.
 
-The map supports individual plant selection, grouped planting records, seasonal browsing, and reference information. In edit mode, export changes to keep a saved copy.
+The map supports individual plant selection, grouped planting records, seasonal browsing, aerial imagery by year, and reference information. In edit mode, export changes to keep a saved copy.
+
+## Files
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | Page structure |
+| `css/site.css` | Styles |
+| `js/data.js` | Map data: property geometry, plant records, plant profiles and photo credits |
+| `js/app.js` | Map drawing, search, plant details and the map editor |
+| `js/polygon-clipping.min.js` | Polygon library used to draw overlapping shapes (MIT license) |
+| `images/plants/` | Plant reference photos, sized for the details panel |
+| `images/aerials/` | Aerial imagery, one file per year, loaded only in Aerial view |
+| `archive/edit-history.json` | Earlier positions, placement batches and measurement notes; the site does not load it |
+
+## Updating
+
+- **Plants and positions** are in `js/data.js`. Each mapped item is one entry in `features`; each kind of plant has one entry in `plantProfiles`, keyed by `"name|cultivar"`. The plant list in Explore is built from this data, so adding a plant needs no HTML changes.
+- **Photos** go in `images/plants/`, with an entry in `plantPhotos` whose `src` points to the file. About 900 px on the short side is plenty for the details panel.
+- **Build number:** after changing any file, raise the number in `index.html` in both places: the `map-build` meta tag and the `?v=` on the stylesheet and script links. Browsers then load the new files instead of cached copies.
+- The **Features** list under Map management in edit mode is still written by hand in `index.html`; new items do not appear there until added.
 
 ## Publishing
 
-The site is served through GitHub Pages. Update the root `index.html` to publish a new version. Keep `CNAME`, which preserves the custom domain, and `.nojekyll` for direct static publishing. Verify the Pages deployment and live site after updates.
+The site is served through GitHub Pages from `main`. Keep `CNAME`, which preserves the custom domain, and `.nojekyll` for direct static publishing. Verify the Pages deployment and live site after updates.
 
 Plant image credits and references are included within the website. Original image licenses continue to apply.
-
-Earlier versions remain available in Git history; duplicate HTML exports are not needed in the published directory.

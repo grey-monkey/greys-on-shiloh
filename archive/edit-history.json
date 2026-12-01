@@ -1,0 +1,2311 @@
+{
+  "description": "Earlier positions, placement batches and measurement notes for the GREYSON SHILOH map. Moved out of js/data.js in Build 164; the site does not load this file.",
+  "features": {
+    "wellhouse": {
+      "previousPoints120": [[135.16473087901548,77.42991078200527],[143.6937493425131,77.42991078200527],[143.6937493425131,67.6709962192077],[135.16473087901548,67.6709962192077]],
+      "initialPoints": [[135.42924011076428,76.55045350060648],[143.42924011076428,76.55045350060648],[143.42924011076428,68.55045350060648],[135.42924011076428,68.55045350060648]]
+    },
+    "drive": {
+      "geometry_revision": "09: owner-directed west-edge alignment; other source geometry retained"
+    },
+    "hall_muscadine": {
+      "initialPoints": [[145.2430809425206,66.89869031193041]]
+    },
+    "carlos_muscadine": {
+      "initialPoints": [[17.731440308571337,59.603240715240986]]
+    },
+    "sunchokes": {
+      "initialPoints": [[40.37247473480373,11.25876071004285],[40.37247473480373,9.717550295538501],[42.062943374082266,11.25876071004285],[42.062943374082266,9.717550295538501],[47.69781026475495,11.25876071004285],[47.69781026475495,9.717550295538501],[49.3882789040335,11.25876071004285],[49.3882789040335,9.717550295538501],[44.1227460626032,11.25876071004285],[44.1227460626032,9.717550295538501],[45.81320857896979,11.25876071004285],[45.81320857896979,9.717550295538501]]
+    },
+    "old_stump": {
+      "initialPoints": [[138.69545932060353,186.3491101809281]]
+    },
+    "power_pole": {
+      "initialPoints": [[29.749571495501044,115.93488792672753]]
+    },
+    "sunchokes_2025_09": {
+      "initialPoints": [[23.091378385295762,107.31244683268454]]
+    },
+    "sunchokes_2026_04": {
+      "initialPoints": [[169.97918785214395,34.79249132028072]]
+    },
+    "sunchokes_2026_03": {
+      "initialPoints": [[113.64137992695383,63.1162883477425]],
+      "previousPoints93": [[106.40915231089322,61.58582572951604]]
+    },
+    "deck_garden_bed": {
+      "initialPoints": [[43.01280944207237,118.15893331999666],[57.04827137135901,118.15893331999666],[57.04827137135901,113.65893331999666],[43.01280944207237,113.65893331999666]]
+    },
+    "gravel_pad": {
+      "initialPoints": [[55.25559247295037,131.1621251953032],[105.31617579045894,132.10109970504604],[105.5037104370594,122.10285832186648],[84.97584313906704,108.21544742450781],[76.4773379633644,108.05604297489744],[57.04827137135901,113.65893331999666]]
+    },
+    "mosquito_pond": {
+      "initialPoints": [[76.4773379633644,108.05604297489744],[84.97584313906704,108.21544742450781],[85.20088471498758,96.21755776469233],[76.70237953928495,96.05815331508195]]
+    },
+    "blackberry_prime_ark_freedom": {
+      "initialPoints": [[20.712326206877833,111.49883527492955]]
+    },
+    "banana_ice_cream": {
+      "initialPoints": [[15.712326206877833,106.49883527492955]]
+    },
+    "banana_blue_java_west": {
+      "initialPoints": [[42.01280944207237,120.15893331999666],[58.04827137135901,120.15893331999666]]
+    },
+    "cactus_bed": {
+      "initialPoints": [[61.04827137135901,127.27007353155932],[69.04686447790266,127.42010124883969],[69.12187833654284,123.42080469556785],[61.12328522999919,123.27077697828749]]
+    },
+    "rosemary_barbeque": {
+      "initialPoints": [[44.36144314809569,117.16546943134253]]
+    },
+    "garden_sage": {
+      "initialPoints": [[41.903900872148,118.35104095438872],[42.007256693501,131.44068596644956]]
+    },
+    "mojito_mint_july": {
+      "initialPoints": [[42.62059710733653,116.84380989014157]]
+    },
+    "mojito_mint_october": {
+      "initialPoints": [[29.939708778453888,114.67560727795234]]
+    },
+    "apple_mint_bed": {
+      "initialPoints": [[54.561804012255344,115.59249719509995]]
+    },
+    "apple_mint_yard": {
+      "initialPoints": [[27.985539849505525,108.82848966677139]]
+    },
+    "comfrey_pole": {
+      "initialPoints": [[29.669402811440865,117.21941123179867]]
+    },
+    "comfrey_deck": {
+      "initialPoints": [[57.3805126547776,117.6804937429287]]
+    },
+    "comfrey_bed": {
+      "initialPoints": [[46.616931718609415,115.11310471644477]]
+    },
+    "comfrey_yard": {
+      "initialPoints": [[29.078304454065506,110.60078371558448]]
+    },
+    "comfrey_drive": {
+      "initialPoints": [[19.01307126961669,107.11594388762606]]
+    },
+    "rose_north_path": {
+      "initialPoints": [[41.01280944207237,142.33736114347732],[41.01280944207237,133.74034523537827]]
+    },
+    "yucca_adams_needle": {
+      "initialPoints": [[23.37638963058442,127.47907469736353]]
+    },
+    "cactus_prickly_pear": {
+      "initialPoints": [[17.29614957462764,141.7420014652137]]
+    },
+    "blackberry_freedom_oct2025": {
+      "initialPoints": [[20.041734732168592,161.33771845514258]]
+    },
+    "apple_mint_path": {
+      "initialPoints": [[39.27252675207227,132.62159207752106]]
+    },
+    "rosemary_barbeque_path": {
+      "initialPoints": [[41.13711534850095,132.18652140502104]]
+    },
+    "crepe_myrtle_north": {
+      "initialPoints": [[16.542422843274906,171.104034569236]]
+    },
+    "comfrey_cherry_myrtle": {
+      "initialPoints": [[16.42230882621355,178.52836342854394]]
+    },
+    "comfrey_myrtle_blackberry": {
+      "initialPoints": [[18.29207878772175,166.2208765121893]]
+    },
+    "muscadine_southern_home": {
+      "initialPoints": [[184.67726035345976,90.19188974034083],[192.51046161691886,94.62370178127203]]
+    },
+    "muscadine_pineapple": {
+      "initialPoints": [[182.9785424181102,114.13169670230529],[190.8117436815693,118.5635087432365]]
+    },
+    "muscadine_noble": {
+      "initialPoints": [[181.2798244827607,138.07150366426976],[189.1130257462198,142.50331570520095]]
+    },
+    "feijoa_coolidge": {
+      "initialPoints": [[189.31220336866986,67.23408579767805]]
+    },
+    "blackberry_freedom_east": {
+      "initialPoints": [[156.33953855609866,137.47172916489149]]
+    },
+    "muscadine_ruby_crisp": {
+      "initialPoints": [[177.88238861206162,185.95111758819866],[185.71558987552072,190.38292962912985]]
+    },
+    "muscadine_nesbitt": {
+      "initialPoints": [[179.58110654741114,162.0113106262342],[187.41430781087024,166.4431226671654]]
+    },
+    "muscadine_ison_plus": {
+      "initialPoints": [[141.2528378899194,184.97030912734064],[141.2528378899194,179.08457315611304]]
+    },
+    "blackberry_freedom_northeast": {
+      "initialPoints": [[117.31888905371163,168.63932372395985]]
+    },
+    "mulberry_pakistan": {
+      "initialPoints": [[123.16422309515598,61.99677927528531]],
+      "placementBatch": "7090-94",
+      "previousPoints124": [[121.4680530004308,64.77254575554802]]
+    },
+    "blackberry_big_daddy": {
+      "initialPoints": [[173.8162203152554,37.88122717401678]],
+      "placementBatch": "7090-94"
+    },
+    "persimmon_jiro": {
+      "initialPoints": [[180.25,32]],
+      "placementBatch": "7090-94",
+      "previousPoints120": [[182.24113555680438,31.163017985812573]],
+      "previousPoints121": [[185.30499510601518,36.01389148285964]]
+    },
+    "fig_olympia_1": {
+      "initialPoints": [[127.77808317084495,58.225268405435415]],
+      "placementBatch": "7090-94",
+      "previousPoints124": [[128.42924011076428,57.14088871212103]]
+    },
+    "fig_olympia_2": {
+      "initialPoints": [[149.77808317084495,58.225268405435415]],
+      "placementBatch": "7090-94",
+      "previousPoints124": [[150.42924011076428,57.14088871212103]]
+    },
+    "feijoa_seedling_1": {
+      "initialPoints": [[188.31220336866986,55.23408579767805]],
+      "placementBatch": "7090-94",
+      "previousPoints122": [[189.31220336866986,55.23408579767805]]
+    },
+    "feijoa_seedling_2": {
+      "initialPoints": [[188.86220336866987,46.73408579767805]],
+      "placementBatch": "7090-94",
+      "previousPoints122": [[189.31220336866986,46.73408579767805]]
+    },
+    "feijoa_seedling_3": {
+      "initialPoints": [[189.31220336866986,38.23408579767805]],
+      "placementBatch": "7090-94"
+    },
+    "feijoa_seedling_4": {
+      "initialPoints": [[187.73309494153386,25.90879063294939]],
+      "placementBatch": "7090-94",
+      "previousPoints120": [[189.31220336866986,25.73408579767805]],
+      "previousPoints121": [[187.16768232370146,26.04062409279548]]
+    },
+    "muscadine_dixie_red_1": {
+      "initialPoints": [[173.31313080435197,69.23189505808911]],
+      "placementBatch": "7090-94"
+    },
+    "muscadine_dixie_red_2": {
+      "initialPoints": [[174.137817091496,62.49646182600457]],
+      "placementBatch": "7090-94"
+    },
+    "muscadine_dixie_red_3": {
+      "initialPoints": [[173.81134006981466,53.00201243091877]],
+      "placementBatch": "7090-94"
+    },
+    "muscadine_dixie_red_4": {
+      "initialPoints": [[169.46967630115478,43.993623678692906]],
+      "placementBatch": "7090-94"
+    },
+    "feijoa_seedling_5": {
+      "initialPoints": [[176.79047062262129,9.567437456476995]],
+      "placementBatch": "7090-94",
+      "previousPoints121": [[177.25971378417472,9.098744430501148]]
+    },
+    "feijoa_seedling_6": {
+      "initialPoints": [[185.79016468910567,9.493230248700094]],
+      "placementBatch": "7090-94",
+      "previousPoints121": [[185.88475322355808,11.670393017382155]]
+    },
+    "feijoa_seedling_7": {
+      "initialPoints": [[195.2898417592836,9.414900418268921]],
+      "placementBatch": "7090-94",
+      "previousPoints121": [[195.2524317493262,10.092883380494222]]
+    },
+    "feijoa_seedling_8": {
+      "initialPoints": [[200.83280959598846,15.21065275128937]],
+      "placementBatch": "7090-94",
+      "previousPoints121": [[201.16134904047135,15.464403875624624]]
+    },
+    "mulberry_dwarf_1": {
+      "initialPoints": [[190.66591895279,17.571273854965444]],
+      "previousPoints121": [[191.55460656843832,19.072295378069672]]
+    },
+    "mulberry_dwarf_2": {
+      "initialPoints": [[192.44145098504058,20.585354344999892]],
+      "previousPoints121": [[193.51973325178633,21.968917470418056]]
+    },
+    "mulberry_dwarf_3": {
+      "initialPoints": [[191.0040950329858,14.090847631644666]],
+      "previousPoints121": [[191.696159570526,15.574368685459678]]
+    },
+    "persimmon_ichi_ki_kei_jiro": {
+      "initialPoints": [[167.5543628183284,17.19895961253541]],
+      "previousPoints121": [[173.49846434960432,20.494360836028726]]
+    },
+    "crepe_myrtle_corner": {
+      "initialPoints": [[207.95475866765307,2.0505008028026555]]
+    },
+    "persimmon_fuyu": {
+      "initialPoints": [[116.02139353343439,16.550577058399078]]
+    },
+    "cassava_cluster": {
+      "initialPoints": [[136.94014729553442,15.172929405054116]]
+    },
+    "banana_dwarf_cavendish": {
+      "initialPoints": [[156.34505305346661,31.95768961084062]]
+    },
+    "elderberry_bob_gordon": {
+      "initialPoints": [[93.51826306326512,86.16658593126687]],
+      "placementBatch": "7106-131"
+    },
+    "elderberry_marge": {
+      "initialPoints": [[90.04755248652889,68.50436160666575]],
+      "placementBatch": "7106-131"
+    },
+    "elderberry_wyldewood": {
+      "initialPoints": [[95.33100338813979,54.465659865754425]],
+      "placementBatch": "7106-131"
+    },
+    "pear_hosui": {
+      "initialPoints": [[82.52405435821719,56.6977119585526]],
+      "placementBatch": "7106-131"
+    },
+    "elderberry_pocahontas": {
+      "initialPoints": [[129.15067364561227,7.406070306475808]],
+      "placementBatch": "134"
+    },
+    "muscadine_carlos_1": {
+      "initialPoints": [[62.68234060819028,20.66812564324522]],
+      "placementBatch": "135"
+    },
+    "muscadine_carlos_2": {
+      "initialPoints": [[69.93209416174713,20.60834761475827]],
+      "placementBatch": "135"
+    },
+    "muscadine_carlos_3": {
+      "initialPoints": [[77.18184771530399,20.548569586271324]],
+      "placementBatch": "135"
+    },
+    "muscadine_carlos_4": {
+      "initialPoints": [[84.43160126886085,20.488791557784374]],
+      "placementBatch": "135"
+    },
+    "muscadine_carlos_5": {
+      "initialPoints": [[91.68135482241769,20.42901352929743]],
+      "placementBatch": "135"
+    },
+    "muscadine_carlos_6": {
+      "initialPoints": [[98.93110837597455,20.36923550081048]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_1": {
+      "initialPoints": [[62.59988815510483,10.668465569373698]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_2": {
+      "initialPoints": [[67.77828355050258,10.625766977597307]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_3": {
+      "initialPoints": [[72.95667894590034,10.583068385820916]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_4": {
+      "initialPoints": [[78.1350743412981,10.540369794044524]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_5": {
+      "initialPoints": [[83.31346973669584,10.497671202268133]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_7": {
+      "initialPoints": [[93.67026052749134,10.41227401871535]],
+      "placementBatch": "135"
+    },
+    "blackberry_south_row_8": {
+      "initialPoints": [[98.8486559228891,10.369575426938958]],
+      "placementBatch": "135"
+    },
+    "comfrey_companion_142_1": {
+      "initialPoints": [[93.7035180996421,83.43289697929306]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_2": {
+      "initialPoints": [[96.14659529663432,82.10335741003001]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_3": {
+      "initialPoints": [[93.76072006496834,80.56326505209199]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_4": {
+      "initialPoints": [[96.83532570125521,78.1147031474315]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_5": {
+      "initialPoints": [[93.39621643036153,76.85191679807143]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_6": {
+      "initialPoints": [[96.25695027406739,74.81128964983955]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_7": {
+      "initialPoints": [[127.48922334220933,60.46313001383418]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_8": {
+      "initialPoints": [[149.55202136855064,60.366734109302875]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_9": {
+      "initialPoints": [[85.31230757497492,56.192049936139554]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_10": {
+      "initialPoints": [[102.19085970492699,56.14654837281185]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_11": {
+      "initialPoints": [[91.43450680836682,55.979131509647345]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_12": {
+      "initialPoints": [[90.94034538568712,54.456923654576116]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_142_13": {
+      "initialPoints": [[102.37438267701543,54.02314208418526]],
+      "placementBatch": "142"
+    },
+    "comfrey_companion_143_1": {
+      "initialPoints": [[58.92916300761497,20.114761838609216]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_2": {
+      "initialPoints": [[60.21715741192039,23.721627870681367]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_3": {
+      "initialPoints": [[63.848745722703136,25.19091842011788]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_5": {
+      "initialPoints": [[71.68359224558189,25.12631599257664]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_7": {
+      "initialPoints": [[79.51843876846064,25.0617135650354]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_9": {
+      "initialPoints": [[87.35328529133939,24.99711113749416]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_11": {
+      "initialPoints": [[95.18813181421814,24.932508709952916]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_13": {
+      "initialPoints": [[103.02297833709689,24.867906282411678]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_14": {
+      "initialPoints": [[59.038433190634414,12.986432731880893]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_15": {
+      "initialPoints": [[58.92916300761497,9.59905705827792]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_143_16": {
+      "initialPoints": [[58.81989282459551,6.320951567694396]],
+      "placementBatch": "143"
+    },
+    "comfrey_companion_144_1": {
+      "initialPoints": [[91.63810046751384,61.564658744036706]],
+      "placementBatch": "144"
+    },
+    "comfrey_companion_148_1": {
+      "initialPoints": [[163.6960687673996,19.64829755245325]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_2": {
+      "initialPoints": [[191.68166768467287,23.672161317446392]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_3": {
+      "initialPoints": [[189.8138264144506,21.558832337423464]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_4": {
+      "initialPoints": [[187.96733190160228,19.2000156475999]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_5": {
+      "initialPoints": [[186.05679711663205,16.787832064341412]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_6": {
+      "initialPoints": [[194.29664546298406,15.581740272712167]],
+      "placementBatch": "148"
+    },
+    "comfrey_companion_148_7": {
+      "initialPoints": [[192.17264310427416,12.753294920661284]],
+      "placementBatch": "148"
+    },
+    "taro_companion_148_1": {
+      "initialPoints": [[177.94502931452385,33.4916697094721]],
+      "placementBatch": "148"
+    },
+    "taro_companion_148_2": {
+      "initialPoints": [[182.13966713850874,31.314300457327267]],
+      "placementBatch": "148"
+    },
+    "taro_companion_148_3": {
+      "initialPoints": [[179.55670949625852,29.948107985393257]],
+      "placementBatch": "148"
+    },
+    "taro_companion_151_1": {
+      "initialPoints": [[84.25697109734868,107.11059489879264]],
+      "placementBatch": "151"
+    },
+    "taro_companion_151_2": {
+      "initialPoints": [[80.52158349417942,103.83260169601145]],
+      "placementBatch": "151"
+    },
+    "taro_companion_151_3": {
+      "initialPoints": [[82.50362589586108,104.06129889620549]],
+      "placementBatch": "151"
+    },
+    "taro_companion_151_4": {
+      "initialPoints": [[84.33320349741336,104.3662284964642]],
+      "placementBatch": "151"
+    },
+    "unknown_tree_east": {
+      "initialPoints": [[136.2237781638267,128.13653905408685]],
+      "placementBatch": "153"
+    },
+    "achira_153_1": {
+      "initialPoints": [[123.8809960816382,28.98721483323996]],
+      "placementBatch": "153"
+    },
+    "achira_153_2": {
+      "initialPoints": [[158.4608588996583,139.59304950845112]],
+      "placementBatch": "153"
+    },
+    "achira_153_3": {
+      "initialPoints": [[158.83953855609866,137.47172916489149]],
+      "placementBatch": "153"
+    },
+    "achira_153_4": {
+      "initialPoints": [[158.4608588996583,135.35040882133185]],
+      "placementBatch": "153"
+    },
+    "achira_153_5": {
+      "initialPoints": [[156.33953855609866,135.47172916489149]],
+      "placementBatch": "153"
+    },
+    "crepe_myrtle_rear_north": {
+      "initialPoints": [[125.0992861026476,92.91529674622234]],
+      "placementBatch": "156"
+    },
+    "crepe_myrtle_rear_south": {
+      "initialPoints": [[105.95478657171695,75.3230218020829]],
+      "placementBatch": "156"
+    },
+    "feijoa_marion": {
+      "initialPoints": [[140.42859094424549,170.9360082233852]],
+      "placementBatch": 161
+    },
+    "feijoa_waingaro": {
+      "initialPoints": [[140.13990494316738,162.9412186456176]],
+      "placementBatch": 161
+    },
+    "feijoa_kaiteri": {
+      "initialPoints": [[139.85121894208928,154.94642906784998]],
+      "placementBatch": 161
+    }
+  },
+  "records": {
+    "measurementUpdate": {
+      "date": "2026-10-13",
+      "source": "Owner annotated Illustrator file Screenshot 2026-10-13 103154.ai, earlier field sketch, and chat clarifications",
+      "units": "decimal feet",
+      "orientation": "Sketch top is east property line; sketch left is north, toward road.",
+      "fixedReferences": ["working property outline","house","wellhouse","gas_tank","crepe_myrtle","pecan_rear","old_stump"],
+      "rowSpacingFt": 9,
+      "rowDirection": "Two straight lanes with a shared 29.5-degree diagonal from inward vine toward boundary vine, inferred from the approximate pink dots.",
+      "eastBoundaryOffsetsFt": {
+        "muscadine_noble": 7.5,
+        "muscadine_nesbitt": 6,
+        "muscadine_ruby_crisp": 5.5
+      },
+      "measurements": [
+        {
+          "from": "muscadine_ruby_crisp.inward",
+          "to": "crepe_myrtle",
+          "feet": 23.5
+        },
+        {
+          "from": "muscadine_nesbitt.inward",
+          "to": "crepe_myrtle",
+          "feet": 20
+        },
+        {
+          "from": "muscadine_ison_plus.stump",
+          "to": "old_stump",
+          "feet": 2.5
+        },
+        {
+          "from": "muscadine_ison_plus.stump",
+          "to": "muscadine_ison_plus.tank",
+          "feet": 5.5
+        },
+        {
+          "from": "muscadine_ison_plus.tank",
+          "to": "gas_tank",
+          "feet": 30.25
+        },
+        {
+          "from": "muscadine_ison_plus.tank",
+          "to": "house.NE",
+          "feet": 41.25
+        },
+        {
+          "from": "blackberry_freedom_northeast",
+          "to": "house.NE",
+          "feet": 15
+        },
+        {
+          "from": "blackberry_freedom_northeast",
+          "to": "gas_tank",
+          "feet": 37.5
+        },
+        {
+          "from": "blackberry_freedom_northeast",
+          "to": "muscadine_ison_plus.tank",
+          "feet": 26.25
+        },
+        {
+          "from": "feijoa_coolidge",
+          "to": "wellhouse.SE",
+          "feet": 46
+        },
+        {
+          "from": "feijoa_coolidge",
+          "to": "wellhouse.NE",
+          "feet": 47
+        },
+        {
+          "from": "feijoa_coolidge",
+          "to": "muscadine_southern_home.boundary",
+          "feet": 28
+        },
+        {
+          "from": "feijoa_coolidge",
+          "to": "muscadine_southern_home.inward",
+          "feet": 23
+        }
+      ],
+      "excludedMeasurement": {
+        "from": "crepe_myrtle",
+        "to": "gas_tank",
+        "feet": 2.25,
+        "reason": "Owner identified likely typo; keep existing landmark positions."
+      },
+      "unknownMetadata": "Do not invent suppliers or transplant dates. Owner identified formerly unknown pair as Nesbitt.",
+      "interpretation": "Boundary offsets are perpendicular to the illustrated east boundary. Pink dots establish approximate orientation, not exact coordinates. Landmarks and the Build 87 Ison and new blackberry positions remain fixed. Original field measurements remain recorded as nominal values.",
+      "nominalVarietySpacingFt": 24,
+      "requestedToleranceFt": 0.5,
+      "isonOrientation": "North-south, matching the two pink dots; positions fitted to the stump, tank, house, and blackberry distances.",
+      "fitDisclosure": "Four older distances around Ruby Crisp and Nesbitt differ by about 14 to 15 inches. Coolidge distances are within about 5.1 inches. This version does not satisfy the earlier six-inch target for every field measurement.",
+      "pairAngleDegrees": 29.5,
+      "constraintPriority": "Preserve a common diagonal, exact 9-ft vine pairs, and 24-ft variety spacing. Fit older reference distances without distorting the rows.",
+      "fitResiduals": [
+        {
+          "measurement": "Ruby Crisp boundary offset",
+          "measuredFt": 5.5,
+          "mappedFt": 6.653607,
+          "differenceFt": 1.153607
+        },
+        {
+          "measurement": "Nesbitt boundary offset",
+          "measuredFt": 6,
+          "mappedFt": 7.206017,
+          "differenceFt": 1.206017
+        },
+        {
+          "measurement": "Noble boundary offset",
+          "measuredFt": 7.5,
+          "mappedFt": 7.758427,
+          "differenceFt": 0.258427
+        },
+        {
+          "measurement": "Ruby Crisp to crepe myrtle",
+          "measuredFt": 23.5,
+          "mappedFt": 24.679436,
+          "differenceFt": 1.179436
+        },
+        {
+          "measurement": "Nesbitt to crepe myrtle",
+          "measuredFt": 20,
+          "mappedFt": 21.215997,
+          "differenceFt": 1.215997
+        },
+        {
+          "measurement": "Coolidge to pumphouse SE corner",
+          "measuredFt": 46,
+          "mappedFt": 45.620546,
+          "differenceFt": -0.379454
+        },
+        {
+          "measurement": "Coolidge to pumphouse NE corner",
+          "measuredFt": 47,
+          "mappedFt": 46.743964,
+          "differenceFt": -0.256036
+        },
+        {
+          "measurement": "Coolidge to inward Southern Home",
+          "measuredFt": 23,
+          "mappedFt": 23.421005,
+          "differenceFt": 0.421005
+        },
+        {
+          "measurement": "Coolidge to boundary Southern Home",
+          "measuredFt": 28,
+          "mappedFt": 27.575712,
+          "differenceFt": -0.424288
+        },
+        {
+          "measurement": "Ruby Crisp diagonal pair",
+          "measuredFt": 9,
+          "mappedFt": 9,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Nesbitt diagonal pair",
+          "measuredFt": 9,
+          "mappedFt": 9,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Noble diagonal pair",
+          "measuredFt": 9,
+          "mappedFt": 9,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Pineapple diagonal pair",
+          "measuredFt": 9,
+          "mappedFt": 9,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Southern Home diagonal pair",
+          "measuredFt": 9,
+          "mappedFt": 9,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Ruby Crisp to Nesbitt · inward row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Ruby Crisp to Nesbitt · boundary row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Nesbitt to Noble · inward row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Nesbitt to Noble · boundary row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Noble to Pineapple · inward row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Noble to Pineapple · boundary row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Pineapple to Southern Home · inward row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        },
+        {
+          "measurement": "Pineapple to Southern Home · boundary row",
+          "measuredFt": 24,
+          "mappedFt": 24,
+          "differenceFt": 0
+        }
+      ]
+    },
+    "plantingRecordUpdate": {
+      "date": "2026-10-13",
+      "source": "Owner supplied planting dates and suppliers",
+      "features": ["muscadine_ison_plus","muscadine_ruby_crisp","muscadine_nesbitt","blackberry_freedom_northeast"],
+      "photoSources": [
+        {
+          "cultivar": "Ison",
+          "supplier": "Ison’s Nursery & Vineyard",
+          "sourcePage": "https://www.isons.com/shop/muscadines/self-fertile-varieties/ison-muscadine/",
+          "originalImage": "https://www.isons.com/wp-content/uploads/2016/10/Ison-Muscadine.jpg",
+          "localFile": "photos-89/ison_plus.jpg",
+          "sha256": "1ba598b41ace2775e0fbfeba92282305613fe680f2414365a21e786cc1fd52f2",
+          "identificationBasis": "Photograph supplied on the nursery product page for this cultivar."
+        },
+        {
+          "cultivar": "Ruby Crisp",
+          "supplier": "Bottoms Nursery",
+          "sourcePage": "https://bottoms-nursery.myshopify.com/products/rubycrisp%E2%84%A2-1-gallon-container-patented-ga-8-1-338-ppaf",
+          "originalImage": "https://cdn.shopify.com/s/files/1/0609/5801/5734/products/1129675796.jpg?v=1637354601",
+          "localFile": "photos-89/ruby_crisp.jpg",
+          "sha256": "0308145701cca96b2c5f53e2d9bd9b591420a03567f0613c0fddfba769f16984",
+          "identificationBasis": "Photograph supplied on the nursery product page for this cultivar."
+        },
+        {
+          "cultivar": "Nesbitt",
+          "supplier": "Bottoms Nursery",
+          "sourcePage": "https://bottoms-nursery.myshopify.com/products/nesbitt-1-gallon-container",
+          "originalImage": "https://cdn.shopify.com/s/files/1/0609/5801/5734/products/447633270.jpg?v=1637354659",
+          "localFile": "photos-89/nesbitt.jpg",
+          "sha256": "241630ee9546f32967ac33be59faefee9901fff8fb010458166ed3ed7c350051",
+          "identificationBasis": "Photograph supplied on the nursery product page for this cultivar."
+        }
+      ],
+      "note": "Ison cultivar name confirmed by owner."
+    },
+    "placement94": {
+      "source": "7090.jpg",
+      "newPlants": 13,
+      "report": [
+        {
+          "measurement": "Wall corner to Dixie Red 1",
+          "measuredFt": 30,
+          "mappedFt": 29.574,
+          "errorFt": -0.426
+        },
+        {
+          "measurement": "Coolidge to Dixie Red 1",
+          "measuredFt": 16.5,
+          "mappedFt": 16.08,
+          "errorFt": -0.42
+        },
+        {
+          "measurement": "Wall corner to Dixie Red 2",
+          "measuredFt": 31.5,
+          "mappedFt": 31.553,
+          "errorFt": 0.053
+        },
+        {
+          "measurement": "Coolidge to Dixie Red 2",
+          "measuredFt": 16.5,
+          "mappedFt": 16.551,
+          "errorFt": 0.051
+        },
+        {
+          "measurement": "Dixie Red 1 to 2",
+          "measuredFt": 6.5,
+          "mappedFt": 6.465,
+          "errorFt": -0.035
+        },
+        {
+          "measurement": "Wall corner to Dixie Red 3",
+          "measuredFt": 33.5,
+          "mappedFt": 33.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Dixie Red 2 to 3",
+          "measuredFt": 9.5,
+          "mappedFt": 9.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Wall corner to Dixie Red 4",
+          "measuredFt": 35,
+          "mappedFt": 35,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Dixie Red 3 to 4",
+          "measuredFt": 10,
+          "mappedFt": 10,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Dixie Red 4 to Big Daddy",
+          "measuredFt": 7.5,
+          "mappedFt": 7.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Big Daddy to seedling 3",
+          "measuredFt": 15.5,
+          "mappedFt": 15.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Jiro to seedling 3",
+          "measuredFt": 10,
+          "mappedFt": 10,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Coolidge to seedling 1",
+          "measuredFt": 12,
+          "mappedFt": 12,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Seedling 1 to 2",
+          "measuredFt": 8.5,
+          "mappedFt": 8.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Seedling 2 to 3",
+          "measuredFt": 8.5,
+          "mappedFt": 8.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Seedling 3 to 4",
+          "measuredFt": 12.5,
+          "mappedFt": 12.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "West pump-house corner to mulberry",
+          "measuredFt": 14,
+          "mappedFt": 14,
+          "errorFt": 0
+        },
+        {
+          "measurement": "West pump-house corner to fig 1",
+          "measuredFt": 12.5,
+          "mappedFt": 12.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Mulberry to fig 1",
+          "measuredFt": 6,
+          "mappedFt": 6,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Wall corner to fig 2",
+          "measuredFt": 13.5,
+          "mappedFt": 13.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Fig 1 to fig 2",
+          "measuredFt": 22,
+          "mappedFt": 22,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Adjusted sunchoke to mulberry",
+          "measuredFt": 8,
+          "mappedFt": 8,
+          "errorFt": 0
+        }
+      ],
+      "fixedAnchors": ["wellhouse","feijoa_coolidge","hall_muscadine"],
+      "assumptions": ["Mulberry/fig cluster bearing follows sketch; one extra building tie needed.","Feijoa seedlings provisionally form a straight north-south row.","Jiro bearing southwest of seedling 3 follows sketch only."],
+      "clarifications": ["All Dixie Red ranges start at pump-house corner by existing Hall.","Mulberry to first fig is six feet.","Fig cultivar is Olympian.","Old sunchoke locations were rough; nearby sunchoke adjusted to eight-foot tie."]
+    },
+    "placement95": {
+      "corrections": ["Both figs 12.5 feet to their respective pump-house corners, 22 feet apart, row parallel to building side.","Dixie Red 1 north of Coolidge and Dixie Red 2 south.","Mulberry and other landmarks remain unchanged."],
+      "report": [
+        {
+          "measurement": "Corner A to Dixie Red 1",
+          "measuredFt": 30,
+          "mappedFt": 29.66,
+          "errorFt": -0.34
+        },
+        {
+          "measurement": "Corner A to Dixie Red 2",
+          "measuredFt": 31.5,
+          "mappedFt": 30.881,
+          "errorFt": -0.619
+        },
+        {
+          "measurement": "Corner A to Dixie Red 3",
+          "measuredFt": 33.5,
+          "mappedFt": 33.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Corner A to Dixie Red 4",
+          "measuredFt": 35,
+          "mappedFt": 35,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Coolidge to Dixie Red 1",
+          "measuredFt": 16.5,
+          "mappedFt": 16.123,
+          "errorFt": -0.377
+        },
+        {
+          "measurement": "Coolidge to Dixie Red 2",
+          "measuredFt": 16.5,
+          "mappedFt": 15.897,
+          "errorFt": -0.603
+        },
+        {
+          "measurement": "Dixie Red 1 to 2",
+          "measuredFt": 6.5,
+          "mappedFt": 6.786,
+          "errorFt": 0.286
+        },
+        {
+          "measurement": "Dixie Red 2 to 3",
+          "measuredFt": 9.5,
+          "mappedFt": 9.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Dixie Red 3 to 4",
+          "measuredFt": 10,
+          "mappedFt": 10,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Dixie Red 4 to Big Daddy",
+          "measuredFt": 7.5,
+          "mappedFt": 7.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Corner B to Olympian 1",
+          "measuredFt": 12.5,
+          "mappedFt": 12.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Corner A to Olympian 2",
+          "measuredFt": 12.5,
+          "mappedFt": 12.5,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Olympian spacing",
+          "measuredFt": 22,
+          "mappedFt": 22,
+          "errorFt": 0
+        },
+        {
+          "measurement": "Mulberry to Olympian 1 (older tie conflicts)",
+          "measuredFt": 6,
+          "mappedFt": 10.33,
+          "errorFt": 4.33
+        }
+      ],
+      "unresolved": "With mulberry unchanged, nearer fig is 10.33 feet away, conflicting with earlier six-foot tie."
+    },
+    "plantingRecordUpdate97": {
+      "source": "Owner handwritten note image-1791925453097.jpg",
+      "features": ["mulberry_pakistan","blackberry_big_daddy","persimmon_jiro","fig_olympia_1","fig_olympia_2","feijoa_seedling_1","feijoa_seedling_2","feijoa_seedling_3","feijoa_seedling_4","muscadine_dixie_red_1","muscadine_dixie_red_2","muscadine_dixie_red_3","muscadine_dixie_red_4"]
+    },
+    "photoCopyReview98": {
+      "profilesReviewed": 30,
+      "newPhotoProfiles": ["mulberry|pakistan","fig|olympian","blackberry|big daddy","persimmon|jiro","feijoa|seedlings","muscadine|dixie red"],
+      "copyRevised": ["mulberry|pakistan","fig|olympian","blackberry|big daddy","persimmon|jiro","feijoa|seedlings","muscadine|dixie red"],
+      "note": "Original reference images embedded; Dixie Red original is 246 by 202 pixels. Geometry and planting records preserved."
+    },
+    "placement121": {
+      "source": "7101–7104.jpg and owner clarifications",
+      "newPlants": 9,
+      "measurementFit": [
+        {
+          "measurement": "Existing feijoa 3 to 4",
+          "measured": 12.5,
+          "mapped": 12.381,
+          "error": -0.119
+        },
+        {
+          "measurement": "Jiro to existing feijoa 4",
+          "measured": 10,
+          "mapped": 10.146,
+          "error": 0.146
+        },
+        {
+          "measurement": "Jiro to mulberry 1",
+          "measured": 18,
+          "mapped": 18.058,
+          "error": 0.058
+        },
+        {
+          "measurement": "Jiro to mulberry 2",
+          "measured": 16.3,
+          "mapped": 16.271,
+          "error": -0.029
+        },
+        {
+          "measurement": "Mulberry 1 to 2",
+          "measured": 3.5,
+          "mapped": 3.5,
+          "error": 0
+        },
+        {
+          "measurement": "Mulberry 1 to 3",
+          "measured": 3.5,
+          "mapped": 3.501,
+          "error": 0.001
+        },
+        {
+          "measurement": "Mulberry long side",
+          "measured": 6.65,
+          "mapped": 6.649,
+          "error": -0.001
+        },
+        {
+          "measurement": "Existing feijoa 4 to mulberry 2",
+          "measured": 7.5,
+          "mapped": 7.545,
+          "error": 0.045
+        },
+        {
+          "measurement": "Mulberry 3 to new feijoa 6",
+          "measured": 7,
+          "mapped": 7.001,
+          "error": 0.001
+        },
+        {
+          "measurement": "Mulberry 3 to new feijoa 7",
+          "measured": 6.5,
+          "mapped": 6.534,
+          "error": 0.034
+        },
+        {
+          "measurement": "Mulberry 2 to new feijoa 8",
+          "measured": 10,
+          "mapped": 10.035,
+          "error": 0.035
+        },
+        {
+          "measurement": "New persimmon to feijoa 5",
+          "measured": 12,
+          "mapped": 12,
+          "error": 0
+        },
+        {
+          "measurement": "New feijoa 5 to 6",
+          "measured": 9,
+          "mapped": 9,
+          "error": 0
+        },
+        {
+          "measurement": "New feijoa 6 to 7",
+          "measured": 9.5,
+          "mapped": 9.5,
+          "error": 0
+        },
+        {
+          "measurement": "New feijoa 7 to 8",
+          "measured": 8,
+          "mapped": 7.986,
+          "error": -0.014
+        },
+        {
+          "measurement": "New feijoa 7 to myrtle",
+          "measured": 15,
+          "mapped": 15.034,
+          "error": 0.034
+        },
+        {
+          "measurement": "New feijoa 8 to myrtle",
+          "measured": 15,
+          "mapped": 15.036,
+          "error": 0.036
+        },
+        {
+          "measurement": "Jiro to Big Daddy",
+          "measured": 12,
+          "mapped": 11.64,
+          "error": -0.36
+        },
+        {
+          "measurement": "Persimmon separation",
+          "measured": 19.5,
+          "mapped": 19.5,
+          "error": 0
+        },
+        {
+          "measurement": "Jiro to corner B",
+          "measured": 59.5,
+          "mapped": 59.55,
+          "error": 0.05
+        },
+        {
+          "measurement": "Jiro to corner A",
+          "measured": 54,
+          "mapped": 53.03,
+          "error": -0.97
+        },
+        {
+          "measurement": "New persimmon to B",
+          "measured": 61.3,
+          "mapped": 61.308,
+          "error": 0.008
+        },
+        {
+          "measurement": "New persimmon to A",
+          "measured": 57.5,
+          "mapped": 56.688,
+          "error": -0.812
+        }
+      ],
+      "wallFootprint": "8 × 8 ft, prior outline centre retained",
+      "myrtleCorner": "Approximate location just inside working boundary corner",
+      "priority": "19.5 ft between persimmons; 3.5/3.5/6.65 ft mulberry triangle; long tape runs approximate",
+      "preserved": "All other existing plant positions except Fuyu Jiro and the adjacent fourth feijoa seedling"
+    },
+    "placement122": {
+      "source": "Owner red/green annotation, codex-clipboard-1aa8b3a0-bb5b-4ff8-8386-41375873569f.png",
+      "priorities": ["Fuyu Jiro near owner red dot; screenshot is approximate","Persimmons 19.5 feet apart","Feijoa seedlings 5–7 parallel to southern working boundary at 9 and 9.5 feet spacing","Retain obtuse mulberry triangle"],
+      "report": [
+        {
+          "measurement": "Existing feijoa 3 to 4",
+          "measured": 12.5,
+          "mapped": 12.426,
+          "error": -0.074
+        },
+        {
+          "measurement": "Jiro to existing feijoa 4",
+          "measured": 10,
+          "mapped": 9.649,
+          "error": -0.351
+        },
+        {
+          "measurement": "Jiro to mulberry 1",
+          "measured": 18,
+          "mapped": 17.795,
+          "error": -0.205
+        },
+        {
+          "measurement": "Jiro to mulberry 2",
+          "measured": 16.3,
+          "mapped": 16.701,
+          "error": 0.401
+        },
+        {
+          "measurement": "Mulberry 1 to 2",
+          "measured": 3.5,
+          "mapped": 3.498,
+          "error": -0.002
+        },
+        {
+          "measurement": "Mulberry 1 to 3",
+          "measured": 3.5,
+          "mapped": 3.497,
+          "error": -0.003
+        },
+        {
+          "measurement": "Mulberry long side",
+          "measured": 6.65,
+          "mapped": 6.652,
+          "error": 0.002
+        },
+        {
+          "measurement": "Existing feijoa 4 to mulberry 2",
+          "measured": 7.5,
+          "mapped": 7.107,
+          "error": -0.393
+        },
+        {
+          "measurement": "Mulberry 3 to new feijoa 6",
+          "measured": 7,
+          "mapped": 6.951,
+          "error": -0.049
+        },
+        {
+          "measurement": "Mulberry 3 to new feijoa 7",
+          "measured": 6.5,
+          "mapped": 6.343,
+          "error": -0.157
+        },
+        {
+          "measurement": "Mulberry 2 to new feijoa 8",
+          "measured": 10,
+          "mapped": 9.965,
+          "error": -0.035
+        },
+        {
+          "measurement": "New persimmon to feijoa 5",
+          "measured": 12,
+          "mapped": 11.981,
+          "error": -0.019
+        },
+        {
+          "measurement": "New feijoa 5 to 6",
+          "measured": 9,
+          "mapped": 9,
+          "error": 0
+        },
+        {
+          "measurement": "New feijoa 6 to 7",
+          "measured": 9.5,
+          "mapped": 9.5,
+          "error": 0
+        },
+        {
+          "measurement": "New feijoa 7 to 8",
+          "measured": 8,
+          "mapped": 8.02,
+          "error": 0.02
+        },
+        {
+          "measurement": "New feijoa 7 to myrtle",
+          "measured": 15,
+          "mapped": 14.65,
+          "error": -0.35
+        },
+        {
+          "measurement": "New feijoa 8 to myrtle",
+          "measured": 15,
+          "mapped": 14.964,
+          "error": -0.036
+        },
+        {
+          "measurement": "Jiro to Big Daddy",
+          "measured": 12,
+          "mapped": 8.717,
+          "error": -3.283
+        },
+        {
+          "measurement": "Persimmon separation",
+          "measured": 19.5,
+          "mapped": 19.5,
+          "error": 0
+        },
+        {
+          "measurement": "Jiro to corner B",
+          "measured": 59.5,
+          "mapped": 57.835,
+          "error": -1.665
+        },
+        {
+          "measurement": "Jiro to corner A",
+          "measured": 54,
+          "mapped": 51.882,
+          "error": -2.118
+        },
+        {
+          "measurement": "New persimmon to B",
+          "measured": 61.3,
+          "mapped": 60.572,
+          "error": -0.728
+        },
+        {
+          "measurement": "New persimmon to A",
+          "measured": 57.5,
+          "mapped": 56.736,
+          "error": -0.764
+        }
+      ],
+      "remainingConflict": "Jiro to Big Daddy: 8.717 feet in revised layout versus sketched 12; older fit pulled Jiro away from owner red dot",
+      "longTapeRuns": "Approximate; differ by up to 2.118 feet with owner positional correction",
+      "preserved": ["Well-house walls","Existing Big Daddy","Corner Crepe Myrtle","All other positions outside the corrected corner group"]
+    },
+    "placement123": {
+      "source": "Owner green dots, codex-clipboard-5ea9d5d1-f149-4b19-a38a-e71538dd022b.png",
+      "changesFeet": {
+        "feijoa_seedling_1": -1,
+        "feijoa_seedling_2": -0.45
+      },
+      "description": "Upper two existing feijoa seedlings shift slightly west, forming a gentle diagonal to unchanged third seedling. Coolidge and all other plants unchanged.",
+      "spacingErrorsInches": [0.5,0.21,0.14]
+    },
+    "placement125": {
+      "source": "image-1791993668689.jpg",
+      "fit": {
+        "status": "Owner confirmed numbers and anchors; both Olympians constrained to 22 ft separation parallel to pump house. Main map not yet updated.",
+        "positions": {
+          "B": [135.42924011076428,68.55045350060648],
+          "A": [143.42924011076428,68.55045350060648],
+          "I": [167.5543628183284,17.19895961253541],
+          "R": [169.46967630115478,43.993623678692906],
+          "M": [123.16422309515598,61.99677927528531],
+          "G": [127.77808317084495,58.225268405435415],
+          "F": [116.02139353343439,16.550577058399078],
+          "C": [136.94014729553442,15.172929405054116],
+          "D": [156.34505305346661,31.95768961084062],
+          "G2": [149.77808317084495,58.225268405435415]
+        },
+        "ties": [
+          {
+            "a": "M",
+            "b": "B",
+            "measured": 14.3,
+            "mapped": 13.906,
+            "error": -0.394
+          },
+          {
+            "a": "M",
+            "b": "G",
+            "measured": 5.5,
+            "mapped": 5.959,
+            "error": 0.459
+          },
+          {
+            "a": "G",
+            "b": "B",
+            "measured": 12.45,
+            "mapped": 12.851,
+            "error": 0.401
+          },
+          {
+            "a": "M",
+            "b": "F",
+            "measured": 46.3,
+            "mapped": 46.004,
+            "error": -0.296
+          },
+          {
+            "a": "G",
+            "b": "F",
+            "measured": 43,
+            "mapped": 43.301,
+            "error": 0.301
+          },
+          {
+            "a": "M",
+            "b": "C",
+            "measured": 49,
+            "mapped": 48.808,
+            "error": -0.192
+          },
+          {
+            "a": "B",
+            "b": "C",
+            "measured": 53,
+            "mapped": 53.399,
+            "error": 0.399
+          },
+          {
+            "a": "F",
+            "b": "C",
+            "measured": 21,
+            "mapped": 20.964,
+            "error": -0.036
+          },
+          {
+            "a": "C",
+            "b": "D",
+            "measured": 26,
+            "mapped": 25.657,
+            "error": -0.343
+          },
+          {
+            "a": "D",
+            "b": "A",
+            "measured": 39.3,
+            "mapped": 38.805,
+            "error": -0.495
+          },
+          {
+            "a": "D",
+            "b": "R",
+            "measured": 18,
+            "mapped": 17.808,
+            "error": -0.192
+          },
+          {
+            "a": "D",
+            "b": "I",
+            "measured": 19,
+            "mapped": 18.533,
+            "error": -0.467
+          },
+          {
+            "a": "C",
+            "b": "I",
+            "measured": 30.5,
+            "mapped": 30.681,
+            "error": 0.181
+          },
+          {
+            "a": "G2",
+            "b": "A",
+            "measured": 12.5,
+            "mapped": 12.121,
+            "error": -0.379
+          }
+        ],
+        "anchorShifts": {
+          "Pakistan": 3.2529790259376172,
+          "nearerOlympian": 1.2648654788860758
+        }
+      },
+      "figPair": "22 ft apart and parallel to pump-house wall; respective wall distances 12.45 / 12.5 ft included in fit",
+      "priority": "New confirmed measurements replace older Pakistan/near-fig ties. Existing Dixie Red and Ichi Ki Kei Jiro held fixed.",
+      "pending": ""
+    },
+    "placement131": {
+      "source": "7106.jpg",
+      "positions": {
+        "A": [93.51826306326512,86.16658593126687],
+        "B": [90.04755248652889,68.50436160666575],
+        "C": [82.52405435821719,56.6977119585526],
+        "D": [95.33100338813979,54.465659865754425]
+      },
+      "anchors": {
+        "pumpHouseNW": [135.42924011076428,76.55045350060648],
+        "pumpHouseSW": [135.42924011076428,68.55045350060648],
+        "Pakistan": [123.16422309515598,61.99677927528531]
+      },
+      "ties": [
+        {
+          "start": "A",
+          "end": "pump house NW wall",
+          "measuredFt": 43,
+          "mappedFt": 43,
+          "differenceFt": 0
+        },
+        {
+          "start": "A",
+          "end": "Pakistan",
+          "measuredFt": 38.25,
+          "mappedFt": 38.25,
+          "differenceFt": 0
+        },
+        {
+          "start": "A",
+          "end": "B",
+          "measuredFt": 18,
+          "mappedFt": 18,
+          "differenceFt": 0
+        },
+        {
+          "start": "B",
+          "end": "Pakistan",
+          "measuredFt": 33.75,
+          "mappedFt": 33.75,
+          "differenceFt": 0
+        },
+        {
+          "start": "B",
+          "end": "C",
+          "measuredFt": 14,
+          "mappedFt": 14.000000000000002,
+          "differenceFt": 1.7763568394002505e-15
+        },
+        {
+          "start": "B",
+          "end": "D",
+          "measuredFt": 15,
+          "mappedFt": 14.999999999999995,
+          "differenceFt": -5.329070518200751e-15
+        },
+        {
+          "start": "C",
+          "end": "D",
+          "measuredFt": 13,
+          "mappedFt": 13.000000000000012,
+          "differenceFt": 1.2434497875801753e-14
+        },
+        {
+          "start": "D",
+          "end": "pump house SW wall",
+          "measuredFt": 42.5,
+          "mappedFt": 42.50000000000001,
+          "differenceFt": 7.105427357601002e-15
+        }
+      ],
+      "pondTie": {
+        "measuredFt": 16,
+        "status": "Unresolved and accepted by owner: pond outline is approximate. Excluded from placement constraints; no further measurement required for this batch.",
+        "toExistingSECornerFt": 13.04610353265327,
+        "endpoint": "Nearest pond corner, confirmed by owner"
+      },
+      "basis": "Exact circle intersections; select branches matching owner sketch. Existing plant and structure coordinates unchanged. Distance agreement is not independent positional verification."
+    },
+    "placement134": {
+      "source": "image-1792001816594.jpg",
+      "position": [129.15067364561227,7.406070306475808],
+      "alternateIntersection": [130.2365373947927,23.894260398582446],
+      "basis": "Southern intersection selected to match owner sketch; existing anchors held fixed.",
+      "ties": [
+        {
+          "anchor": "persimmon_fuyu",
+          "measuredFt": 16,
+          "mappedFt": 15.999999999999996,
+          "differenceFt": -3.552713678800501e-15
+        },
+        {
+          "anchor": "cassava_cluster",
+          "measuredFt": 11,
+          "mappedFt": 11.000000000000002,
+          "differenceFt": 1.7763568394002505e-15
+        }
+      ]
+    },
+    "placement135": {
+      "source": "7108.jpg",
+      "rowLengthFt": 36.25,
+      "rowSeparationFt": 10,
+      "carlosSpacingFt": 7.25,
+      "blackberrySpacingFt": 5.178571428571429,
+      "northRow": [[62.61728006233841,21.622879036606207],[69.86044024291544,21.30802891590867],[77.10360042349248,20.993178795211133],[84.34676060406952,20.678328674513597],[91.58992078464655,20.36347855381606],[98.83308096522359,20.048628433118523]],
+      "southRow": [[62.183004033790084,11.632313270293055],[67.3566898770594,11.407420326937672],[72.5303757203287,11.182527383582288],[77.70406156359802,10.957634440226904],[82.87774740686733,10.732741496871522],[88.05143325013664,10.507848553516139],[93.22511909340595,10.282955610160755],[98.39880493667526,10.058062666805371]],
+      "ties": [
+        {
+          "measurement": "Hosui to west Carlos",
+          "measuredFt": 40.25,
+          "mappedFt": 40.330181841513124,
+          "differenceFt": 0.08018184151312369
+        },
+        {
+          "measurement": "Hosui to east Carlos",
+          "measuredFt": 40.5,
+          "mappedFt": 40.11408321428132,
+          "differenceFt": -0.3859167857186776
+        },
+        {
+          "measurement": "Wyldewood to east Carlos",
+          "measuredFt": 34.5,
+          "mappedFt": 34.59474815620083,
+          "differenceFt": 0.09474815620082921
+        },
+        {
+          "measurement": "Fuyu to east Carlos",
+          "measuredFt": 18,
+          "mappedFt": 17.5406514235558,
+          "differenceFt": -0.45934857644419935
+        },
+        {
+          "measurement": "Fuyu to east blackberry",
+          "measuredFt": 18.5,
+          "mappedFt": 18.78053172771411,
+          "differenceFt": 0.2805317277141093
+        }
+      ],
+      "basis": "Rigid parallel rows with equal spacing; least-squares fit to five anchor distances. All existing anchors fixed. 4.5 and 7 ft sketch spacings treated as approximate; explicit counts and 36.25-ft endpoint lengths govern."
+    },
+    "placement136": {
+      "source": "7108.jpg",
+      "rowLengthFt": 36.25,
+      "rowSeparationFt": 10,
+      "carlosSpacingFt": 7.25,
+      "blackberrySpacingFt": 5.178571428571429,
+      "northRow": [[62.68234060819028,20.66812564324522],[69.93209416174713,20.60834761475827],[77.18184771530399,20.548569586271324],[84.43160126886085,20.488791557784374],[91.68135482241769,20.42901352929743],[98.93110837597455,20.36923550081048]],
+      "southRow": [[62.59988815510483,10.668465569373698],[67.77828355050258,10.625766977597307],[72.95667894590034,10.583068385820916],[78.1350743412981,10.540369794044524],[83.31346973669584,10.497671202268133],[88.4918651320936,10.45497261049174],[93.67026052749134,10.41227401871535],[98.8486559228891,10.369575426938958]],
+      "ties": [
+        {
+          "measurement": "Hosui to west Carlos",
+          "measuredFt": 40.25,
+          "mappedFt": 41.13179663703242,
+          "differenceFt": 0.8817966370324228,
+          "previousMappedFt": 40.330181841513124,
+          "changeFt": 0.8016147955192992
+        },
+        {
+          "measurement": "Hosui to east Carlos",
+          "measuredFt": 40.5,
+          "mappedFt": 39.86163096616008,
+          "differenceFt": -0.6383690338399219,
+          "previousMappedFt": 40.11408321428132,
+          "changeFt": -0.25245224812124434
+        },
+        {
+          "measurement": "Wyldewood to east Carlos",
+          "measuredFt": 34.5,
+          "mappedFt": 34.28595791862575,
+          "differenceFt": -0.2140420813742523,
+          "previousMappedFt": 34.59474815620083,
+          "changeFt": -0.3087902375750815
+        },
+        {
+          "measurement": "Fuyu to east Carlos",
+          "measuredFt": 18,
+          "mappedFt": 17.51171034088596,
+          "differenceFt": -0.48828965911404154,
+          "previousMappedFt": 17.5406514235558,
+          "changeFt": -0.02894108266984219
+        },
+        {
+          "measurement": "Fuyu to east blackberry",
+          "measuredFt": 18.5,
+          "mappedFt": 18.2512382650808,
+          "differenceFt": -0.24876173491919928,
+          "previousMappedFt": 18.78053172771411,
+          "changeFt": -0.5292934626333086
+        }
+      ],
+      "basis": "Owner requested rows parallel to southern property boundary. Bearing fixed to working boundary SW to SE; translation least-squares fitted to five original anchor distances. Existing anchors unchanged; row lengths, equal spacing and 10-ft perpendicular separation exact.",
+      "boundaryEndpoints": [[-3.8674172343161137,1.9957766916618347],[210.29864176774046,0.22986497047219423]],
+      "rotationDegrees": 2.016578024264049
+    },
+    "plantingChart137": {
+      "direction": "east to west",
+      "vacantPosition": 3,
+      "vacantPoint": [88.4918651320936,10.45497261049174],
+      "removedFeatureId": "blackberry_south_row_6",
+      "reason": "Died; owner requested dot removal",
+      "positions": {
+        "1": {
+          "variety": "big daddy",
+          "planted": "2026-04",
+          "supplier": "Ison’s",
+          "featureId": "blackberry_south_row_8"
+        },
+        "2": {
+          "variety": "ouachita",
+          "planted": "2025-08",
+          "supplier": "Chestnut Hill Nursery",
+          "featureId": "blackberry_south_row_7"
+        },
+        "4": {
+          "variety": "apache",
+          "planted": "2025-08",
+          "supplier": "Bar Rat Homie",
+          "featureId": "blackberry_south_row_5"
+        },
+        "5": {
+          "variety": "doyle's",
+          "planted": "2025-10",
+          "supplier": "Doyle's Thornless Blackberries",
+          "featureId": "blackberry_south_row_4"
+        },
+        "6": {
+          "variety": "black satin",
+          "planted": "2025-08",
+          "supplier": "Plant Addicts",
+          "featureId": "blackberry_south_row_3"
+        },
+        "7": {
+          "variety": "chester",
+          "planted": "2025-10",
+          "supplier": "Plant Addicts",
+          "featureId": "blackberry_south_row_2"
+        },
+        "8": {
+          "variety": "prime-ark",
+          "planted": "2025-10",
+          "supplier": "Plant Addicts",
+          "featureId": "blackberry_south_row_1"
+        }
+      }
+    },
+    "placement142": {
+      "source": "codex-clipboard-413ea7b1-02bc-4d1f-8123-774bb1b149ce.png",
+      "method": "Screenshot registration against nine existing landmarks; yellow annotation centroids mapped to property coordinates. Approximate companion planting positions, not measured survey ties.",
+      "scalePixelsPerFoot": 14.984500134810142,
+      "offset": [-799.0289510248429,1485.0097798433414],
+      "maxAnchorResidualPixels": 0.3307880683403255,
+      "anchors": [
+        ["elderberry_bob_gordon",[602.5,193.8]],
+        ["elderberry_marge",[550.3,458.5]],
+        ["pear_hosui",[437.5,635.5]],
+        ["elderberry_wyldewood",[629.5,669]],
+        ["mulberry_pakistan",[1046.5,556]],
+        ["fig_olympia_1",[1115.5,612.5]],
+        ["fig_olympia_2",[1445.5,612.5]],
+        ["pecan_rear",[1239.5,105.8]],
+        ["hall_muscadine",[1377.5,482.5]]
+      ],
+      "annotationPixels": [[605.0714285714286,234.8095238095238],[652.9285714285714,249.8095238095238],[605.9285714285714,277.8095238095238],[652,314.5],[600.4666666666667,333.4222222222222],[643.3333333333334,364],[1111.3333333333333,579],[1441.9333333333334,580.4444444444445],[479.3333333333333,643],[732.25,643.6818181818181],[571.0714285714286,646.1904761904761],[563.6666666666666,669],[735,675.5]],
+      "points": [[93.7035180996421,83.43289697929306],[96.89729449702533,82.43186258608338],[93.76072006496834,80.56326505209199],[96.83532570125521,78.1147031474315],[93.39621643036153,76.85191679807143],[96.25695027406739,74.81128964983955],[127.48922334220933,60.46313001383418],[149.55202136855064,60.366734109302875],[85.31230757497492,56.192049936139554],[102.19085970492699,56.14654837281185],[91.43450680836682,55.979131509647345],[90.94034538568712,54.456923654576116],[102.37438267701543,54.02314208418526]]
+    },
+    "placement143": {
+      "source": "codex-clipboard-6f5a1a18-c0ce-4eb6-a49c-71ae596d682c.png",
+      "method": "Screenshot registration to nine berry-row/Fuyu anchors. Eleven equally spaced points parallel to Carlos; two points round the left corner with equal center distances along the quarter-circle join. Three lower-left points retain annotation positions. Gap intentionally retained.",
+      "scalePixelsPerFoot": 18.30325478309108,
+      "maxAnchorResidualPixels": 0.23420210362451144,
+      "anchors": [
+        ["muscadine_carlos_1",[422.2,337.9]],
+        ["muscadine_carlos_2",[555.1,338.9]],
+        ["muscadine_carlos_3",[687.6,340.1]],
+        ["muscadine_carlos_4",[820.2,341.1]],
+        ["muscadine_carlos_5",[953,342.3]],
+        ["muscadine_carlos_6",[1085.9,343.3]],
+        ["blackberry_south_row_1",[420.5,521]],
+        ["blackberry_south_row_8",[1084.1,526.5]],
+        ["persimmon_fuyu",[1398.3,413.3]]
+      ],
+      "annotationPixels": [[963.5,251.5],[443.5,260.5],[743.5,256.5],[355.5,478.5],[350.5,337.5],[1160.5,268.3478260869565],[1089.5,259.5],[838.5,257.5],[375.5,288.5],[1026.7142857142858,258.3061224489796],[353.5,540.5],[351.5,600.5],[685.5,256.5],[535.5,257.5],[601.5,258.5],[896.5,255.5]],
+      "upperPoints": [[58.68818200192798,20.114761838609216],[60.21715741192039,23.721627870681367],[63.848745722703136,25.19091842011788],[67.76616898414251,25.158617206347262],[71.68359224558189,25.12631599257664],[75.60101550702126,25.09401477880602],[79.51843876846064,25.0617135650354],[83.43586202990001,25.029412351264778],[87.35328529133939,24.99711113749416],[91.27070855277876,24.96480992372354],[95.18813181421814,24.932508709952916],[99.10555507565752,24.900207496182297],[103.02297833709689,24.867906282411678]],
+      "lowerPoints": [[59.038433190634414,12.986432731880893],[58.92916300761497,9.59905705827792],[58.81989282459551,6.320951567694396]],
+      "upperSpacingFt": 3.91755642941839,
+      "gapFt": 7.136928733637494
+    },
+    "placement144": {
+      "source": "codex-clipboard-462be346-22d7-4345-b54e-101a4600602e.png",
+      "anchors": [
+        ["elderberry_bob_gordon",[268,142.7]],
+        ["elderberry_marge",[219.4,389.6]],
+        ["pear_hosui",[114,554.5]],
+        ["elderberry_wyldewood",[293,585.7]],
+        ["mulberry_pakistan",[682,480.4]],
+        ["fig_olympia_1",[746.6,533.2]],
+        ["sunchokes_2026_03",[548.8,464.8]]
+      ],
+      "scalePixelsPerFoot": 13.973621438596629,
+      "maxAnchorResidualPixels": 0.22731964396228932,
+      "annotationPixels": [[304.5,199.5],[241.5,486.5]],
+      "movedId": "comfrey_companion_142_2",
+      "previousPoint": [96.89729449702533,82.43186258608338],
+      "updatedPoint": [96.14659529663432,82.10335741003001],
+      "newPoint": [91.63810046751384,61.564658744036706],
+      "movementFt": 0.8194296432040756,
+      "method": "Screenshot registration; move upper-right comfrey to upper yellow mark and add lower yellow mark. Approximate owner placement."
+    },
+    "placement145": {
+      "movedId": "comfrey_companion_143_1",
+      "previousPoint": [58.68818200192798,20.114761838609216],
+      "updatedPoint": [58.92916300761497,20.114761838609216],
+      "eastShiftFt": 0.2409810056869901,
+      "basis": "Owner requested small eastward nudge to visually align the curved endpoint with the three separate lower-left comfrey. Set x to mean x of those three; y unchanged. Preserve lower three, gap and rest of curved/straight run. Supersedes equal-spacing constraint for this one endpoint."
+    },
+    "placement148": {
+      "anchors": [
+        ["persimmon_jiro",[413.7,181.8]],
+        ["persimmon_ichi_ki_kei_jiro",[294.5,320.4]],
+        ["mulberry_dwarf_1",[511.2,317]],
+        ["mulberry_dwarf_2",[527.9,288.7]],
+        ["mulberry_dwarf_3",[514.4,349.6]],
+        ["crepe_myrtle_corner",[673.2,462.2]],
+        ["blackberry_big_daddy",[353.3,126.7]],
+        ["muscadine_dixie_red_4",[312.5,69.5]],
+        ["banana_dwarf_cavendish",[189.6,182.2]]
+      ],
+      "scalePixelsPerFoot": 9.369104473164054,
+      "maxAnchorResidualPixels": 0.17559624498323956,
+      "added": [
+        {
+          "id": "comfrey_companion_148_1",
+          "annotationPixels": [258.5,297.5],
+          "point": [163.6960687673996,19.64829755245325]
+        },
+        {
+          "id": "comfrey_companion_148_2",
+          "annotationPixels": [520.7,259.8],
+          "point": [191.68166768467287,23.672161317446392]
+        },
+        {
+          "id": "comfrey_companion_148_3",
+          "annotationPixels": [503.2,279.6],
+          "point": [189.8138264144506,21.558832337423464]
+        },
+        {
+          "id": "comfrey_companion_148_4",
+          "annotationPixels": [485.9,301.7],
+          "point": [187.96733190160228,19.2000156475999]
+        },
+        {
+          "id": "comfrey_companion_148_5",
+          "annotationPixels": [468,324.3],
+          "point": [186.05679711663205,16.787832064341412]
+        },
+        {
+          "id": "comfrey_companion_148_6",
+          "annotationPixels": [545.2,335.6],
+          "point": [194.29664546298406,15.581740272712167]
+        },
+        {
+          "id": "comfrey_companion_148_7",
+          "annotationPixels": [525.3,362.1],
+          "point": [192.17264310427416,12.753294920661284]
+        },
+        {
+          "id": "taro_companion_148_1",
+          "annotationPixels": [392,167.8],
+          "point": [177.94502931452385,33.4916697094721]
+        },
+        {
+          "id": "taro_companion_148_2",
+          "annotationPixels": [431.3,188.2],
+          "point": [182.13966713850874,31.314300457327267]
+        },
+        {
+          "id": "taro_companion_148_3",
+          "annotationPixels": [407.1,201],
+          "point": [179.55670949625852,29.948107985393257]
+        }
+      ],
+      "method": "Uniform screenshot registration to existing landmarks; approximate owner placements."
+    },
+    "placement151": {
+      "anchors": [
+        [[76.4773379633644,108.05604297489744],[116.8,292.3]],
+        [[84.97584313906704,108.21544742450781],[228.8,290.2]],
+        [[85.20088471498758,96.21755776469233],[231.8,448.4]],
+        [[76.70237953928495,96.05815331508195],[119.8,450.5]],
+        [[93.51826306326512,86.16658593126687],[340.3,579.5]],
+        [[93.7035180996421,83.43289697929306],[342.7,615.5]],
+        [[96.14659529663432,82.10335741003001],[375,633]],
+        [[93.76072006496834,80.56326505209199],[343.5,653.2]]
+      ],
+      "scalePixelsPerFoot": 13.117781929357577,
+      "maxAnchorResidualPixels": 0.5164815179196012,
+      "added": [
+        {
+          "id": "taro_companion_151_1",
+          "annotationPixels": [219,305],
+          "point": [84.25697109734868,107.11059489879264]
+        },
+        {
+          "id": "taro_companion_151_2",
+          "annotationPixels": [170,348],
+          "point": [80.52158349417942,103.83260169601145]
+        },
+        {
+          "id": "taro_companion_151_3",
+          "annotationPixels": [196,345],
+          "point": [82.50362589586108,104.06129889620549]
+        },
+        {
+          "id": "taro_companion_151_4",
+          "annotationPixels": [220,341],
+          "point": [84.33320349741336,104.3662284964642]
+        }
+      ],
+      "method": "Screenshot registration; approximate owner placements around pond. All taro share April 2026 / Mountain East per owner confirmation."
+    },
+    "placement152": {
+      "keptIds": ["comfrey_companion_143_1","comfrey_companion_143_2","comfrey_companion_143_3","comfrey_companion_143_5","comfrey_companion_143_7","comfrey_companion_143_9","comfrey_companion_143_11","comfrey_companion_143_13"],
+      "removedFeatures": [
+        {
+          "commonName": "Comfrey",
+          "cultivar": null,
+          "scientificName": "Symphytum sp.",
+          "kind": "Perennial herb",
+          "aboutTitle": "About comfrey",
+          "about": "Comfrey’s botanical name, Symphytum, comes from Greek words meaning ‘grow together’, reflecting its place in historical herbal medicine. Coarse, hairy leaves give the plant a substantial texture, while hanging clusters of tubular flowers provide a softer contrast to its broad foliage.",
+          "aboutSources": [
+            {
+              "title": "NC State Extension · Comfrey",
+              "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+            }
+          ],
+          "hidePlantingRecords": true,
+          "photo": {
+            "asset": "clean_comfrey",
+            "alt": "Comfrey flowers and foliage against a natural green background",
+            "referenceSubject": "Comfrey flowers and foliage against a natural green background"
+          },
+          "markerKey": "comfrey",
+          "seasonal": {
+            "flowering": [5,6],
+            "harvest": [4,5,6,7,8,9,10],
+            "floweringLabel": "May–Jun",
+            "harvestLabel": "Biomass: Apr–Oct",
+            "basis": "Regional estimate",
+            "note": "Harvest refers to leafy material for mulch or compost during active growth.",
+            "sources": [
+              {
+                "title": "Seasonal reference · NC State Extension",
+                "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+              }
+            ]
+          },
+          "id": "comfrey_companion_143_4",
+          "profileKey": "comfrey|",
+          "name": "Comfrey",
+          "label": "Comfrey",
+          "group": "plants",
+          "shape": "point",
+          "points": [[67.76616898414251,25.158617206347262]],
+          "initialPoints": [[67.76616898414251,25.158617206347262]],
+          "markerMode": "individual",
+          "markerCount": 1,
+          "markerStyle": {
+            "family": "herbaceous",
+            "diameter": 6,
+            "color": "#C4D1C3",
+            "strokeColor": "#94A592"
+          },
+          "note": "",
+          "source": "Owner yellow-dot berry-row companion markup · 14 October 2026",
+          "positionStatus": "estimated",
+          "placementBatch": "143"
+        },
+        {
+          "commonName": "Comfrey",
+          "cultivar": null,
+          "scientificName": "Symphytum sp.",
+          "kind": "Perennial herb",
+          "aboutTitle": "About comfrey",
+          "about": "Comfrey’s botanical name, Symphytum, comes from Greek words meaning ‘grow together’, reflecting its place in historical herbal medicine. Coarse, hairy leaves give the plant a substantial texture, while hanging clusters of tubular flowers provide a softer contrast to its broad foliage.",
+          "aboutSources": [
+            {
+              "title": "NC State Extension · Comfrey",
+              "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+            }
+          ],
+          "hidePlantingRecords": true,
+          "photo": {
+            "asset": "clean_comfrey",
+            "alt": "Comfrey flowers and foliage against a natural green background",
+            "referenceSubject": "Comfrey flowers and foliage against a natural green background"
+          },
+          "markerKey": "comfrey",
+          "seasonal": {
+            "flowering": [5,6],
+            "harvest": [4,5,6,7,8,9,10],
+            "floweringLabel": "May–Jun",
+            "harvestLabel": "Biomass: Apr–Oct",
+            "basis": "Regional estimate",
+            "note": "Harvest refers to leafy material for mulch or compost during active growth.",
+            "sources": [
+              {
+                "title": "Seasonal reference · NC State Extension",
+                "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+              }
+            ]
+          },
+          "id": "comfrey_companion_143_6",
+          "profileKey": "comfrey|",
+          "name": "Comfrey",
+          "label": "Comfrey",
+          "group": "plants",
+          "shape": "point",
+          "points": [[75.60101550702126,25.09401477880602]],
+          "initialPoints": [[75.60101550702126,25.09401477880602]],
+          "markerMode": "individual",
+          "markerCount": 1,
+          "markerStyle": {
+            "family": "herbaceous",
+            "diameter": 6,
+            "color": "#C4D1C3",
+            "strokeColor": "#94A592"
+          },
+          "note": "",
+          "source": "Owner yellow-dot berry-row companion markup · 14 October 2026",
+          "positionStatus": "estimated",
+          "placementBatch": "143"
+        },
+        {
+          "commonName": "Comfrey",
+          "cultivar": null,
+          "scientificName": "Symphytum sp.",
+          "kind": "Perennial herb",
+          "aboutTitle": "About comfrey",
+          "about": "Comfrey’s botanical name, Symphytum, comes from Greek words meaning ‘grow together’, reflecting its place in historical herbal medicine. Coarse, hairy leaves give the plant a substantial texture, while hanging clusters of tubular flowers provide a softer contrast to its broad foliage.",
+          "aboutSources": [
+            {
+              "title": "NC State Extension · Comfrey",
+              "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+            }
+          ],
+          "hidePlantingRecords": true,
+          "photo": {
+            "asset": "clean_comfrey",
+            "alt": "Comfrey flowers and foliage against a natural green background",
+            "referenceSubject": "Comfrey flowers and foliage against a natural green background"
+          },
+          "markerKey": "comfrey",
+          "seasonal": {
+            "flowering": [5,6],
+            "harvest": [4,5,6,7,8,9,10],
+            "floweringLabel": "May–Jun",
+            "harvestLabel": "Biomass: Apr–Oct",
+            "basis": "Regional estimate",
+            "note": "Harvest refers to leafy material for mulch or compost during active growth.",
+            "sources": [
+              {
+                "title": "Seasonal reference · NC State Extension",
+                "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+              }
+            ]
+          },
+          "id": "comfrey_companion_143_8",
+          "profileKey": "comfrey|",
+          "name": "Comfrey",
+          "label": "Comfrey",
+          "group": "plants",
+          "shape": "point",
+          "points": [[83.43586202990001,25.029412351264778]],
+          "initialPoints": [[83.43586202990001,25.029412351264778]],
+          "markerMode": "individual",
+          "markerCount": 1,
+          "markerStyle": {
+            "family": "herbaceous",
+            "diameter": 6,
+            "color": "#C4D1C3",
+            "strokeColor": "#94A592"
+          },
+          "note": "",
+          "source": "Owner yellow-dot berry-row companion markup · 14 October 2026",
+          "positionStatus": "estimated",
+          "placementBatch": "143"
+        },
+        {
+          "commonName": "Comfrey",
+          "cultivar": null,
+          "scientificName": "Symphytum sp.",
+          "kind": "Perennial herb",
+          "aboutTitle": "About comfrey",
+          "about": "Comfrey’s botanical name, Symphytum, comes from Greek words meaning ‘grow together’, reflecting its place in historical herbal medicine. Coarse, hairy leaves give the plant a substantial texture, while hanging clusters of tubular flowers provide a softer contrast to its broad foliage.",
+          "aboutSources": [
+            {
+              "title": "NC State Extension · Comfrey",
+              "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+            }
+          ],
+          "hidePlantingRecords": true,
+          "photo": {
+            "asset": "clean_comfrey",
+            "alt": "Comfrey flowers and foliage against a natural green background",
+            "referenceSubject": "Comfrey flowers and foliage against a natural green background"
+          },
+          "markerKey": "comfrey",
+          "seasonal": {
+            "flowering": [5,6],
+            "harvest": [4,5,6,7,8,9,10],
+            "floweringLabel": "May–Jun",
+            "harvestLabel": "Biomass: Apr–Oct",
+            "basis": "Regional estimate",
+            "note": "Harvest refers to leafy material for mulch or compost during active growth.",
+            "sources": [
+              {
+                "title": "Seasonal reference · NC State Extension",
+                "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+              }
+            ]
+          },
+          "id": "comfrey_companion_143_10",
+          "profileKey": "comfrey|",
+          "name": "Comfrey",
+          "label": "Comfrey",
+          "group": "plants",
+          "shape": "point",
+          "points": [[91.27070855277876,24.96480992372354]],
+          "initialPoints": [[91.27070855277876,24.96480992372354]],
+          "markerMode": "individual",
+          "markerCount": 1,
+          "markerStyle": {
+            "family": "herbaceous",
+            "diameter": 6,
+            "color": "#C4D1C3",
+            "strokeColor": "#94A592"
+          },
+          "note": "",
+          "source": "Owner yellow-dot berry-row companion markup · 14 October 2026",
+          "positionStatus": "estimated",
+          "placementBatch": "143"
+        },
+        {
+          "commonName": "Comfrey",
+          "cultivar": null,
+          "scientificName": "Symphytum sp.",
+          "kind": "Perennial herb",
+          "aboutTitle": "About comfrey",
+          "about": "Comfrey’s botanical name, Symphytum, comes from Greek words meaning ‘grow together’, reflecting its place in historical herbal medicine. Coarse, hairy leaves give the plant a substantial texture, while hanging clusters of tubular flowers provide a softer contrast to its broad foliage.",
+          "aboutSources": [
+            {
+              "title": "NC State Extension · Comfrey",
+              "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+            }
+          ],
+          "hidePlantingRecords": true,
+          "photo": {
+            "asset": "clean_comfrey",
+            "alt": "Comfrey flowers and foliage against a natural green background",
+            "referenceSubject": "Comfrey flowers and foliage against a natural green background"
+          },
+          "markerKey": "comfrey",
+          "seasonal": {
+            "flowering": [5,6],
+            "harvest": [4,5,6,7,8,9,10],
+            "floweringLabel": "May–Jun",
+            "harvestLabel": "Biomass: Apr–Oct",
+            "basis": "Regional estimate",
+            "note": "Harvest refers to leafy material for mulch or compost during active growth.",
+            "sources": [
+              {
+                "title": "Seasonal reference · NC State Extension",
+                "url": "https://plants.ces.ncsu.edu/plants/symphytum-officinale/"
+              }
+            ]
+          },
+          "id": "comfrey_companion_143_12",
+          "profileKey": "comfrey|",
+          "name": "Comfrey",
+          "label": "Comfrey",
+          "group": "plants",
+          "shape": "point",
+          "points": [[99.10555507565752,24.900207496182297]],
+          "initialPoints": [[99.10555507565752,24.900207496182297]],
+          "markerMode": "individual",
+          "markerCount": 1,
+          "markerStyle": {
+            "family": "herbaceous",
+            "diameter": 6,
+            "color": "#C4D1C3",
+            "strokeColor": "#94A592"
+          },
+          "note": "",
+          "source": "Owner yellow-dot berry-row companion markup · 14 October 2026",
+          "positionStatus": "estimated",
+          "placementBatch": "143"
+        }
+      ],
+      "straightSpacingFt": 7.835112858836786,
+      "method": "Preserve three curved-corner points and existing far endpoint. Retain every second straight-section point, leaving five equally spaced points after corner. Separate lower three unchanged."
+    },
+    "placement153": {
+      "eastSideTies": [
+        {
+          "measurement": "Unknown-house SE",
+          "measured": 31,
+          "mapped": 31.160834803088022,
+          "error": 0.16083480308802223
+        },
+        {
+          "measurement": "Unknown-pecan",
+          "measured": 36,
+          "mapped": 36.09469012580103,
+          "error": 0.09469012580102998
+        },
+        {
+          "measurement": "Unknown-blackberry",
+          "measured": 22,
+          "mapped": 22.176329510632776,
+          "error": 0.17632951063277602
+        },
+        {
+          "measurement": "Blackberry-gas",
+          "measured": 13.75,
+          "mapped": 13.828949724941728,
+          "error": 0.0789497249417277
+        },
+        {
+          "measurement": "Blackberry-Noble inward",
+          "measured": 24.75,
+          "mapped": 24.947496699143194,
+          "error": 0.19749669914319412
+        }
+      ],
+      "pendingMyrtleTies": [
+        {
+          "measurement": "Myrtle north-house SE",
+          "measured": 36.25,
+          "mapped": 38.022988375113464,
+          "error": 1.7729883751134636
+        },
+        {
+          "measurement": "Myrtle north-pecan",
+          "measured": 11,
+          "mapped": 12.772664378123935,
+          "error": 1.7726643781239346
+        },
+        {
+          "measurement": "Myrtle north-south",
+          "measured": 26,
+          "mapped": 25.559245604656265,
+          "error": -0.44075439534373473
+        },
+        {
+          "measurement": "Myrtle south-Bob Gordon",
+          "measured": 16.5,
+          "mapped": 15.862828186312635,
+          "error": -0.637171813687365
+        },
+        {
+          "measurement": "Myrtle south-pumphouse NW",
+          "measured": 29.5,
+          "mapped": 29.21195056906028,
+          "error": -0.2880494309397186
+        }
+      ],
+      "singleAchiraTies": [
+        {
+          "anchor": "persimmon_fuyu",
+          "measured": 14.7,
+          "mapped": 14.7120124849842,
+          "error": 0.012012484984200711
+        },
+        {
+          "anchor": "cassava_cluster",
+          "measured": 19,
+          "mapped": 19.00988985551454,
+          "error": 0.009889855514540358
+        },
+        {
+          "anchor": "mulberry_pakistan",
+          "measured": 33,
+          "mapped": 33.017345565137354,
+          "error": 0.017345565137354413
+        }
+      ],
+      "clusterDistancesFt": [3,2.5,3,2],
+      "clusterBearingsDegrees": [45,0,-45,-90],
+      "clusterNote": "Distances exact from blackberry; approximate bearings following owner sketch.",
+      "pendingMyrtlePoints": [[130.30473038721226,103.442422412835],[109.09117257547096,89.18549424274694]]
+    },
+    "placement156": {
+      "points": [[130.8173670980464,105.23827500424194],[109.42944269005476,90.47580772226681]],
+      "ties": [
+        {
+          "name": "House corner to north myrtle",
+          "fieldFt": 36.25,
+          "mappedCenterFt": 37.039466910476776,
+          "differenceFt": 0.7894669104767758
+        },
+        {
+          "name": "Pecan to north myrtle",
+          "fieldFt": 11,
+          "mappedCenterFt": 14.201044115039672,
+          "differenceFt": 3.2010441150396716
+        },
+        {
+          "name": "Myrtle separation",
+          "fieldFt": 26,
+          "mappedCenterFt": 25.987953954348743,
+          "differenceFt": -0.012046045651256776
+        },
+        {
+          "name": "Bob Gordon to south myrtle",
+          "fieldFt": 16.5,
+          "mappedCenterFt": 16.48438744873446,
+          "differenceFt": -0.01561255126554073
+        },
+        {
+          "name": "Pump house NW corner to south myrtle",
+          "fieldFt": 29.5,
+          "mappedCenterFt": 29.494151218786527,
+          "differenceFt": -0.005848781213472876
+        }
+      ],
+      "method": "Existing anchors fixed. Asymmetric least squares allows center distances longer than owner tape distances to trunk/stem edges; larger allowance at large pecan trunk. No trunk diameters inferred. Provisional centers, not surveyed centers. Weights positive [1,.5,.75,1.5,1.5], negative5."
+    },
+    "placement157": {
+      "movedId": "crepe_myrtle_rear_south",
+      "previousPoint": [109.42944269005476,90.47580772226681],
+      "point": [105.95478657171695,75.3230218020829],
+      "bobGordonFt": 16.5,
+      "pumpHouseNWFt": 29.500000000000004,
+      "otherMyrtleFt": 38.89820413049299,
+      "otherMyrtleFieldFt": 26,
+      "method": "Correct mirror solution selected using owner sketch. Preserve all other plants. The26ft myrtle-to-myrtle tie remains unresolved; it conflicts with fixed other myrtle position."
+    },
+    "placement158": {
+      "movedId": "crepe_myrtle_rear_north",
+      "previousPoint": [130.8173670980464,105.23827500424194],
+      "point": [125.0992861026476,92.91529674622234],
+      "leftMyrtleFt": 25.999999999999996,
+      "pecanFt": 11.000000000000002,
+      "houseCornerFt": 43.89645324114446,
+      "houseFieldFt": 36.25,
+      "method": "Western circle intersection, honoring owner26ft separation and sketch direction. Original house tie is superseded as placement constraint, retained for reference."
+    }
+  }
+}
