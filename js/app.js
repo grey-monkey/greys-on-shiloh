@@ -39,7 +39,7 @@ const MONTHS=['January','February','March','April','May','June','July','August',
 const currentMonth=()=>Number(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',month:'numeric'}).format(new Date()));
 let seasonMonth=currentMonth();
 const normalizeSearch=t=>String(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
-function searchMatches(f){const q=normalizeSearch($('plantSearch').value);const aliases=f.id==='sunchokes'?'Jerusalem artichoke sunroot':f.id==='crepe_myrtle'?'crape myrtle':'';const hay=normalizeSearch([profileFor(f).commonName,profileFor(f).cultivar,profileFor(f).scientificName,aliases].join(' '));return q.split(' ').every(t=>hay.includes(t));}
+function searchMatches(f){const q=normalizeSearch($('plantSearch').value);const p=profileFor(f);const hay=normalizeSearch([p.commonName,p.cultivar,p.scientificName,p.searchAliases].join(' '));return q.split(' ').every(t=>hay.includes(t));}
 function seasonMatches(f){return seasonActivity==='all'||!!profileFor(f).seasonal?.[seasonActivity]?.includes(seasonMonth);}
 function browseMatches(f){return searchMatches(f)&&seasonMatches(f);}
 function refreshBrowse(){
@@ -206,7 +206,7 @@ function renderPlantings(f){
   const legacy=!match&&record.supplier==='Legacy';
   if(legacy){title.textContent='Legacy';row.classList.add('legacy-row');}
   row.appendChild(title);
-  const source=document.createElement('span');source.className='planting-source';source.textContent=record.supplier||'Source not recorded';if(!legacy)row.appendChild(source);
+  const source=document.createElement('span');source.className='planting-source';source.textContent=legacy?(record.locationLabel||record.plantingLabel||''):(record.supplier||'Source not recorded');if(source.textContent)row.appendChild(source);
   const count=batch.members.reduce((n,item)=>n+markerPoints(item).length,0);
   if(multi){const quantity=document.createElement('span');quantity.className='planting-count';quantity.textContent=count+' mapped';quantity.title='Mapped locations in this planting';row.appendChild(quantity);
    row.type='button';row.dataset.planting=record.id;row.dataset.plantingGroup=batch.key;
@@ -275,11 +275,27 @@ $('plus').onclick=()=>{stopCamera();scale=Math.min(35,scale*1.3);draw()};$('minu
 for(const id of ['aerial','plan'])$(id).onclick=()=>{mode=id;for(const key of ['aerial','plan'])$(key).setAttribute('aria-pressed',key===mode);$('year').disabled=mode==='plan';draw()};$('year').onchange=draw;
 for(const id of ['working','boundary','grid',...Object.keys(groups).map(g=>'layer-'+g)])$(id).onchange=()=>{if(edit)finishEdit(true);draw()};
 $('measure').onclick=()=>{if(!editorMode)return;finishEdit(true);measure=!measure;$('measure').setAttribute('aria-pressed',measure);status(measure?'Select two points to measure':'');};$('clear').onclick=()=>{measurement=[];status(measure?'Select two points to measure':'');draw()};
-$('export').onclick=()=>{if(!editorMode)return;finishEdit(true);const payload={type:'property-atlas-edits',version:1,revision:DATA.revision,crs:DATA.crs,corners:DATA.working,names:DATA.cornerNames,features:DATA.features,plantProfiles:DATA.plantProfiles,yearViewed:$('year').value,accuracy:'Owner-positioned map geometry; not survey verified'};const a=document.createElement('a');const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));a.href=url;a.download='Grey_Property_Map_Edits_90.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);changed=false;$('saveStatus').hidden=false;$('saveStatus').textContent='Edits exported';status('Exported · Keep the JSON file to restore or share edits')};
+$('export').onclick=()=>{if(!editorMode)return;finishEdit(true);const payload={type:'property-atlas-edits',version:1,revision:DATA.revision,crs:DATA.crs,corners:DATA.working,names:DATA.cornerNames,features:DATA.features,plantProfiles:DATA.plantProfiles,yearViewed:$('year').value,accuracy:'Owner-positioned map geometry; not survey verified'};const a=document.createElement('a');const url=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));a.href=url;a.download='Grey_Property_Map_Edits_'+DATA.revision+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);changed=false;$('saveStatus').hidden=false;$('saveStatus').textContent='Edits exported';status('Exported · Keep the JSON file to restore or share edits')};
 function validPoints(pts,n){return Array.isArray(pts)&&pts.length>=n&&pts.length<=500&&pts.every(p=>Array.isArray(p)&&p.length===2&&p.every(v=>typeof v==='number'&&Number.isFinite(v)&&Math.abs(v)<10000))}
 function validateImport(o){if(o.crs!==DATA.crs)throw Error('This file uses a different map coordinate system.');if(!validPoints(o.corners,4)||o.corners.length!==4)throw Error('The perimeter must contain four valid corners.');if(o.features){if(!Array.isArray(o.features)||o.features.length<1||o.features.length>DATA.features.length)throw Error('The file contains an invalid number of mapped features.');const ids=new Set();for(const f of o.features){const original=BASE.features.find(x=>x.id===f.id);if(!original||ids.has(f.id)||f.shape!==original.shape||!validPoints(f.points,f.shape==='polygon'?3:1)||f.shape==='point'&&f.points.length!==1)throw Error('A feature has invalid or incompatible geometry.');ids.add(f.id)}}return o;}
 $('import').onclick=()=>{if(editorMode)$('importFile').click()};$('importFile').onchange=async e=>{if(!editorMode)return;try{const file=e.target.files[0];if(!file)return;if(file.size>2000000)throw Error('Choose a map-edit JSON file smaller than 2 MB.');const o=validateImport(JSON.parse(await file.text()));finishEdit(false);DATA.working=JSON.parse(JSON.stringify(o.corners));if(o.features)for(const f of o.features)DATA.features.find(x=>x.id===f.id).points=JSON.parse(JSON.stringify(f.points));if(aerialSources[o.yearViewed])$('year').value=o.yearViewed;changed=false;$('saveStatus').hidden=false;$('saveStatus').textContent='Edits imported';updateDetails();fit();status('Imported your saved geometry')}catch(err){status('Import failed: '+err.message)}finally{e.target.value=''}};
 window.addEventListener('beforeunload',e=>{if(changed||(edit&&JSON.stringify(editPoints())!==JSON.stringify(edit.before))){e.preventDefault();e.returnValue=''}});
+// The editor's Features list is built from DATA so every mapped item can be chosen.
+function renderFeatureOptions(){
+ const select=$('feature'),order=['plants','references','structures','paving','utilities','garden'];
+ for(const f of DATA.features)if(!order.includes(f.group))order.push(f.group);
+ const labelFor=f=>{if(f.group!=='plants')return f.name||f.label||f.id;const p=profileFor(f);return [p.commonName||f.name,p.cultivar,f.transplantedLabel,f.locationLabel||(!f.transplantedLabel&&f.plantingLabel)].filter(Boolean).join(' · ');};
+ const all=document.createElement('option');all.value='';all.textContent='All features';select.replaceChildren(all);
+ for(const group of order){
+  const items=DATA.features.filter(f=>f.group===group).map(f=>({f,text:labelFor(f)})).sort((a,b)=>a.text.localeCompare(b.text));if(!items.length)continue;
+  const counts=new Map(),seen=new Map();for(const i of items)counts.set(i.text,(counts.get(i.text)||0)+1);
+  const optgroup=document.createElement('optgroup');optgroup.label=groups[group]||group;
+  for(const i of items){const o=document.createElement('option');o.value=i.f.id;let text=i.text;if(counts.get(text)>1){const n=(seen.get(text)||0)+1;seen.set(text,n);text+=' · '+n;}o.textContent=text;optgroup.appendChild(o);}
+  select.appendChild(optgroup);
+ }
+ select.value=selected;
+}
+renderFeatureOptions();
 $('sides').innerHTML=DATA.sides.map((s,i)=>'<div class="row"><span>'+['North','East','South','West'][i]+'</span><span>'+s.toFixed(1)+' ft</span></div>').join('');rebuildGeometry();updateDetails();const layoutObserver=new ResizeObserver(()=>{resize();if(feature()&&!edit)focusFeature()});layoutObserver.observe(c);layoutObserver.observe($('detailPanel'));
 
 function closeDetails(){select('');const target=selectionReturnFocus?.isConnected&&selectionReturnFocus.getClientRects().length?selectionReturnFocus:($('layersButton').getClientRects().length?$('layersButton'):$('plantSearch'));target?.focus?.({preventScroll:true});}

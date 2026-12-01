@@ -1021,8 +1021,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Sage",
-      "cultivar": "Garden Sage",
+      "commonName": "Garden Sage",
       "scientificName": "Salvia officinalis",
       "kind": "Perennial herb",
       "aboutTitle": "About Garden Sage",
@@ -1035,8 +1034,8 @@ const DATA = {
       ],
       "id": "garden_sage",
       "profileKey": "sage|garden",
-      "name": "Sage · Garden Sage",
-      "label": "Sage · Garden Sage",
+      "name": "Garden Sage",
+      "label": "Garden Sage",
       "group": "plants",
       "shape": "multipoint",
       "points": [[41.903900872148,118.35104095438872],[42.007256693501,131.44068596644956]],
@@ -1167,8 +1166,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Mint",
-      "cultivar": "Apple",
+      "commonName": "Apple Mint",
       "scientificName": "Mentha suaveolens",
       "kind": "Perennial herb",
       "aboutTitle": "About apple mint",
@@ -1181,8 +1179,8 @@ const DATA = {
       ],
       "id": "apple_mint_bed",
       "profileKey": "mint|apple",
-      "name": "Mint · Apple",
-      "label": "Mint · Apple",
+      "name": "Apple Mint",
+      "label": "Apple Mint",
       "group": "plants",
       "shape": "point",
       "points": [[54.561804012255344,115.59249719509995]],
@@ -1215,8 +1213,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Mint",
-      "cultivar": "Apple",
+      "commonName": "Apple Mint",
       "scientificName": "Mentha suaveolens",
       "kind": "Perennial herb",
       "aboutTitle": "About apple mint",
@@ -1229,8 +1226,8 @@ const DATA = {
       ],
       "id": "apple_mint_yard",
       "profileKey": "mint|apple",
-      "name": "Mint · Apple",
-      "label": "Mint · Apple",
+      "name": "Apple Mint",
+      "label": "Apple Mint",
       "group": "plants",
       "shape": "point",
       "points": [[27.985539849505525,108.82848966677139]],
@@ -1539,8 +1536,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Yucca",
-      "cultivar": "Adam’s Needle",
+      "commonName": "Adam’s Needle",
       "scientificName": "Yucca filamentosa",
       "kind": "Perennial planting",
       "aboutTitle": "About Adam’s Needle",
@@ -1553,8 +1549,8 @@ const DATA = {
       ],
       "id": "yucca_adams_needle",
       "profileKey": "yucca|adam’s needle",
-      "name": "Yucca · Adam’s Needle",
-      "label": "Yucca",
+      "name": "Adam’s Needle",
+      "label": "Adam’s Needle",
       "group": "plants",
       "shape": "point",
       "points": [[23.37638963058442,127.47907469736353]],
@@ -1689,8 +1685,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Mint",
-      "cultivar": "Apple",
+      "commonName": "Apple Mint",
       "scientificName": "Mentha suaveolens",
       "kind": "Perennial herb",
       "aboutTitle": "About apple mint",
@@ -1703,8 +1698,8 @@ const DATA = {
       ],
       "id": "apple_mint_path",
       "profileKey": "mint|apple",
-      "name": "Mint · Apple",
-      "label": "Mint",
+      "name": "Apple Mint",
+      "label": "Apple Mint",
       "group": "plants",
       "shape": "point",
       "points": [[39.27252675207227,132.62159207752106]],
@@ -2820,8 +2815,7 @@ const DATA = {
       }
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -2848,8 +2842,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_1",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[188.31220336866986,55.23408579767805]],
@@ -2871,8 +2865,7 @@ const DATA = {
       "positionBasis": "Owner green-dot refinement · 14 October 2026"
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -2899,8 +2892,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_2",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[188.86220336866987,46.73408579767805]],
@@ -2922,8 +2915,7 @@ const DATA = {
       "positionBasis": "Owner green-dot refinement · 14 October 2026"
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -2950,8 +2942,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_3",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[189.31220336866986,38.23408579767805]],
@@ -2972,8 +2964,7 @@ const DATA = {
       "plantingRecordSource": "Owner handwritten dates and suppliers · image-1791925453097.jpg · 13 October 2026"
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -3000,8 +2991,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_4",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[187.73309494153386,25.90879063294939]],
@@ -3255,8 +3246,7 @@ const DATA = {
       "plantingRecordSource": "Owner handwritten dates and suppliers · image-1791925453097.jpg · 13 October 2026"
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -3283,8 +3273,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_5",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[176.79047062262129,9.567437456476995]],
@@ -3306,8 +3296,7 @@ const DATA = {
       "positionBasis": "Owner annotated screenshot · 14 October 2026; short ties prioritized over long tape runs."
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -3334,8 +3323,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_6",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[185.79016468910567,9.493230248700094]],
@@ -3357,8 +3346,7 @@ const DATA = {
       "positionBasis": "Owner annotated screenshot · 14 October 2026; short ties prioritized over long tape runs."
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -3385,8 +3373,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_7",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[195.2898417592836,9.414900418268921]],
@@ -3408,8 +3396,7 @@ const DATA = {
       "positionBasis": "Owner annotated screenshot · 14 October 2026; short ties prioritized over long tape runs."
     },
     {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About",
@@ -3436,8 +3423,8 @@ const DATA = {
       },
       "id": "feijoa_seedling_8",
       "profileKey": "feijoa|seedlings",
-      "name": "Feijoa · Seedlings",
-      "label": "Seedlings",
+      "name": "Feijoa Seedlings",
+      "label": "Feijoa Seedlings",
       "group": "plants",
       "shape": "point",
       "points": [[200.83280959598846,15.21065275128937]],
@@ -3732,7 +3719,8 @@ const DATA = {
         "family": "tree",
         "diameter": 10
       },
-      "positionStatus": "estimated"
+      "positionStatus": "estimated",
+      "locationLabel": "Southeast corner"
     },
     {
       "commonName": "Persimmon",
@@ -7604,7 +7592,8 @@ const DATA = {
       "supplier": "Legacy",
       "supplierStatus": "owner recorded",
       "positionStatus": "estimated",
-      "positionBasis": "Owner correction: counterclockwise/left of pecan;26ft from corrected left myrtle and11ft from pecan. House tie secondary to explicit placement correction."
+      "positionBasis": "Owner correction: counterclockwise/left of pecan;26ft from corrected left myrtle and11ft from pecan. House tie secondary to explicit placement correction.",
+      "locationLabel": "Backyard · north"
     },
     {
       "commonName": "Crepe Myrtle",
@@ -7658,7 +7647,8 @@ const DATA = {
       "supplier": "Legacy",
       "supplierStatus": "owner recorded",
       "positionStatus": "estimated",
-      "positionBasis": "Owner sketch 7113 and correction: south of Bob Gordon. Southern intersection of Bob Gordon16.5ft and pump-house NW29.5ft ties. Other plants fixed."
+      "positionBasis": "Owner sketch 7113 and correction: south of Bob Gordon. Southern intersection of Bob Gordon16.5ft and pump-house NW29.5ft ties. Other plants fixed.",
+      "locationLabel": "Backyard · south"
     },
     {
       "commonName": "Feijoa",
@@ -7858,7 +7848,7 @@ const DATA = {
     "2020": "images/aerials/2020.jpg",
     "2022": "images/aerials/2022.jpg"
   },
-  "revision": 164,
+  "revision": 165,
   "registration": {
     "svg_viewbox": [0,0,3200,3200],
     "feet_per_svg_unit": 0.10031778950244188,
@@ -7979,7 +7969,8 @@ const DATA = {
         "alt": "Lagerstroemia indica flowers; reference photograph, not the mapped planting",
         "referenceSubject": "Lagerstroemia indica flowers"
       },
-      "markerKey": "crepe myrtle"
+      "markerKey": "crepe myrtle",
+      "searchAliases": "crape myrtle"
     },
     "japanese cherry|": {
       "commonName": "Cherry",
@@ -8144,7 +8135,8 @@ const DATA = {
         "alt": "Sunchoke flowers; reference photograph, not the mapped planting",
         "referenceSubject": "Sunchoke flowers"
       },
-      "markerKey": "sunchoke"
+      "markerKey": "sunchoke",
+      "searchAliases": "Jerusalem artichoke sunroot"
     },
     "blackberry|prime-ark freedom": {
       "commonName": "Blackberry",
@@ -8385,8 +8377,7 @@ const DATA = {
       }
     },
     "mint|apple": {
-      "commonName": "Mint",
-      "cultivar": "Apple",
+      "commonName": "Apple Mint",
       "scientificName": "Mentha suaveolens",
       "kind": "Perennial herb",
       "aboutTitle": "About apple mint",
@@ -8420,8 +8411,7 @@ const DATA = {
       }
     },
     "sage|garden": {
-      "commonName": "Sage",
-      "cultivar": "Garden Sage",
+      "commonName": "Garden Sage",
       "scientificName": "Salvia officinalis",
       "kind": "Perennial herb",
       "aboutTitle": "About Garden Sage",
@@ -8493,8 +8483,7 @@ const DATA = {
       }
     },
     "yucca|adam’s needle": {
-      "commonName": "Yucca",
-      "cultivar": "Adam’s Needle",
+      "commonName": "Adam’s Needle",
       "scientificName": "Yucca filamentosa",
       "kind": "Perennial planting",
       "aboutTitle": "About Adam’s Needle",
@@ -8904,8 +8893,7 @@ const DATA = {
       }
     },
     "feijoa|seedlings": {
-      "commonName": "Feijoa",
-      "cultivar": "Seedlings",
+      "commonName": "Feijoa Seedlings",
       "scientificName": "Acca sellowiana",
       "kind": "Evergreen shrub",
       "aboutTitle": "About feijoa seedlings",

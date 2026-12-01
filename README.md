@@ -25,10 +25,11 @@ The map supports individual plant selection, grouped planting records, seasonal 
 
 ## Updating
 
-- **Plants and positions** are in `js/data.js`. Each mapped item is one entry in `features`; each kind of plant has one entry in `plantProfiles`, keyed by `"name|cultivar"`. The plant list in Explore is built from this data, so adding a plant needs no HTML changes.
+- **Plants and positions** are in `js/data.js`. Each mapped item is one entry in `features`; each kind of plant has one entry in `plantProfiles`, keyed by `"name|cultivar"`. The plant list in Explore and the Features list in edit mode are built from this data, so adding a plant needs no HTML changes.
+- **Search** matches a plant's common name, cultivar and scientific name. Other names to match go in the profile's `searchAliases`, such as `"crape myrtle"`.
+- **Legacy plants** (supplier `"Legacy"`, already growing before planting records began) are listed separately in planting history, each with its `locationLabel`.
 - **Photos** go in `images/plants/`, with an entry in `plantPhotos` whose `src` points to the file. About 900 px on the short side is plenty for the details panel.
-- **Build number:** after changing any file, raise the number in `index.html` in both places: the `map-build` meta tag and the `?v=` on the stylesheet and script links. Browsers then load the new files instead of cached copies.
-- The **Features** list under Map management in edit mode is still written by hand in `index.html`; new items do not appear there until added.
+- **Build number:** after changing any file, raise the number in `index.html` in both places: the `map-build` meta tag and the `?v=` on the stylesheet and script links. Browsers then load the new files instead of cached copies. Also set `revision` in `js/data.js` to match; exported edit files are named with it.
 
 ## Publishing
 
